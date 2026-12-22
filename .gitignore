@@ -3,5 +3,4 @@ __pycache__/
 *.pyo
 .DS_Store
 Thumbs.db
-docs/screenshots/
-MayaUILocalizer/maya_ui_localizer/icons/*.png
+maya_ui_localizer/icons/*.png

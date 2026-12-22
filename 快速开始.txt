@@ -13,7 +13,6 @@ Maya UI 汉化中心 v5.0.0 —— 快速开始
 3. 安装器会自动：
    - 复制插件到 Documents/maya/scripts/MayaUILocalizer
    - 写入自启动钩子（Documents/maya/scripts/userSetup.py）
-   - 清理旧版 MayaRuntimeTranslator 的残留启动块与旧 Shelf
    - 创建 Shelf 按钮「汉化中心」
    - 立即启动服务并打开管理器
 4. 重启 Maya 验证：Shelf → 汉化中心 → 总览，应显示「本次会话：由 Maya 自启动拉起」。
