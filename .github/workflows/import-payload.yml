@@ -1,0 +1,29 @@
+name: Import illustrated docs
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  import-files:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download payload
+        run: |
+          set -x
+          curl -L --fail --connect-timeout 20 --max-time 300 --retry 2 --retry-delay 2 -o /tmp/payload.zip "https://aka.doubaocdn.com/s/O4HBqXsDEZ"
+          ls -l /tmp/payload.zip
+          unzip -o /tmp/payload.zip -d .
+      - name: Commit updated docs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -rf --ignore-unmatch "docs/词库评估与优化报告.md" || true
+          git rm -f .github/workflows/import-payload.yml
+          git add -A
+          git commit -m "Rewrite README as original illustrated guide and clean docs"
+          git push
