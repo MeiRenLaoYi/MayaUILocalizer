@@ -1,0 +1,50 @@
+Maya UI 汉化中心 v5.0.0 —— 快速开始
+=====================================
+
+【当前电脑：已经安装好，直接重启 Maya 即可自动生效】
+重启 Maya 后，右侧 Shelf 会出现「MayaUILocalizer」标签页，点击「汉化中心」即可打开管理器。
+之后每次启动 Maya 都会自动拉起后台服务并应用本地词库，不需要再手动点刷新。
+
+【新机器 / 重新安装】
+1. 解压压缩包到任意目录（不要只复制单个文件，保持目录结构完整）。
+2. 打开 Maya，把解压目录里的 install_to_maya.py 直接拖进 Maya 视窗；
+   或在 Maya 脚本编辑器（Python）执行：
+   exec(open(r"C:/你的解压目录/MayaUILocalizer/install_to_maya.py", encoding="utf-8").read())
+3. 安装器会自动：
+   - 复制插件到 Documents/maya/scripts/MayaUILocalizer
+   - 写入自启动钩子（Documents/maya/scripts/userSetup.py）
+   - 清理旧版 MayaRuntimeTranslator 的残留启动块与旧 Shelf
+   - 创建 Shelf 按钮「汉化中心」
+   - 立即启动服务并打开管理器
+4. 重启 Maya 验证：Shelf → 汉化中心 → 总览，应显示「本次会话：由 Maya 自启动拉起」。
+
+【日常使用】
+- 什么都不用做：启动 Maya 就自动汉化，新窗口/新菜单出现时自动捕捉并翻译。
+- 关闭管理器窗口不会撤销汉化；只有「总览 → 还原英文（暂停）」才会恢复英文。
+- 词典可以在「词典管理」里搜索、编辑、新增；保存后立即生效并写入“我的词库”。
+
+【零 Token 离线翻译流程】
+1. 「离线翻译」→ 扫描并捕捉当前界面（或先打开一些英文插件窗口）。
+2. 导出 Excel(.xlsx) 或 CSV；同目录会自动生成 *.system_prompt.txt。
+3. 把表格 + System Prompt 发给外部 AI 翻译（按表格列要求填 translation 列）。
+4. 回到「离线翻译」→ 导入翻译表；只更新有译文且合法的词条，空词条留在待翻译池。
+5. 详细列说明见 docs/架构与持久化说明.md 与 README。
+
+【可选：接入 AI 自动翻译】
+1. 「AI 接口」→ 填写 OpenAI 兼容的 Base URL / API Key / 模型名称 → 保存 → 测试连接。
+2. 勾选「启用 API 自动翻译」或点「立即翻译待处理词条」。
+3. AI 译文先进入「AI 暂存」，体检审核后在「词典管理 → AI 暂存」点「采纳为我的词条」。
+
+【遇到问题】
+- 「诊断 / 关于」→ 查看自启动状态与运行日志；可点「修复 / 重装自启动」。
+- 日志文件：Documents/maya/MayaUILocalizer/logs/runtime.log
+- 词典/设置/待翻译池都在 Documents/maya/MayaUILocalizer，升级插件不会丢。
+
+【卸载（保留词典）】
+把 uninstall_from_maya.py 拖进 Maya 视窗，或脚本编辑器执行：
+exec(open(r"C:/你的目录/MayaUILocalizer/uninstall_from_maya.py", encoding="utf-8").read())
+卸载后重启 Maya。如需彻底删除个人数据，再手动删除 Documents/maya/MayaUILocalizer。
+
+【兼容性】
+- 实测：Maya 2027.3（Windows，Python 3.13.9，PySide6 6.8.3 / Qt 6.8.3，界面语言 zh_CN）。
+- 目标：Maya 2027.3 及以上；不修改 Maya 安装目录，不写入场景。

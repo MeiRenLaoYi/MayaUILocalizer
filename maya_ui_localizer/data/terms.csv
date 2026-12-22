@@ -1,0 +1,1658 @@
+﻿source,translation,domain,plugin,context,protected,priority,origin
+abort gpu cache pre-population,中止 GPU 缓存预填充,通用界面,Maya,,0,40,v3.1-base
+about,关于,通用界面,Maya,,0,40,v3.1-base
+About Chaos V-Ray,关于 Chaos V-Ray,界面,V-Ray,,0,88,v5-plugin
+About Maya,关于 Maya,界面,Maya,,0,90,v5-curated
+absolute,绝对值,Maya 核心,Maya,,0,60,v4.1-pro
+accept,确定,Maya 核心,Maya,,0,60,v4.1-pro
+ACES,ACES,渲染,通用,色彩标准名,1,100,v5-protected
+ACES 1.0 SDR-video (sRGB),ACES 1.0 SDR-video (sRGB),渲染,通用,OCIO 视图变换名,1,100,v5-protected
+ACEScg,ACEScg,渲染,通用,色彩空间名,1,100,v5-protected
+Adaptive Sampling,自适应采样,渲染,Maya,,0,90,v5-curated
+Add,添加,界面,通用,,0,90,v5-curated
+add melanin controls,添加黑色素控制,通用界面,Maya,,0,40,v3.1-base
+Add VRayFur to selection (works for meshes only),将 VRayFur 添加到选定对象（仅适用于网格）,毛发,V-Ray,,0,88,v5-plugin
+Add/Move Guides,添加/移动引导线,毛发,XGen,,0,90,v5-curated
+Adobe Substance 3D for Maya,Adobe Substance 3D for Maya,材质,Substance,产品名,1,100,v5-protected
+advanced,高级,通用界面,Maya,,0,40,v3.1-base
+Advanced Options,高级选项,界面,通用,,0,90,v5-curated
+aero,Aero 体积雾,渲染,Redshift,Aero 为 Redshift 体积大气效果，保留产品内名称,0,110,v5-correction
+ai abs,Arnold 绝对值,材质,Arnold,aiAbs 为 Arnold 数学工具节点，不是人工智能,0,110,v5-correction
+ai add,Arnold 加法,材质,Arnold,aiAdd 为 Arnold 数学工具节点，不是人工智能,0,110,v5-correction
+ai ambient occlusion,Arnold 环境光遮蔽,材质,Arnold,,0,110,v5-correction
+ai aov id 1,ai aov id 1,灯光渲染,Arnold,保留产品名/技术缩写,1,40,v3.1-base
+ai aov id 2,ai aov id 2,灯光渲染,Arnold,保留产品名/技术缩写,1,40,v3.1-base
+ai aov id 3,ai aov id 3,灯光渲染,Arnold,保留产品名/技术缩写,1,40,v3.1-base
+ai aov id 4,ai aov id 4,灯光渲染,Arnold,保留产品名/技术缩写,1,40,v3.1-base
+ai aov id 5,ai aov id 5,灯光渲染,Arnold,保留产品名/技术缩写,1,40,v3.1-base
+ai aov id 6,ai aov id 6,灯光渲染,Arnold,保留产品名/技术缩写,1,40,v3.1-base
+ai aov id 7,ai aov id 7,灯光渲染,Arnold,保留产品名/技术缩写,1,40,v3.1-base
+ai aov id 8,ai aov id 8,灯光渲染,Arnold,保留产品名/技术缩写,1,40,v3.1-base
+ai area light,Arnold 面光源,灯光,Arnold,,0,110,v5-correction
+ai atan,Arnold 反正切,通用界面,Arnold,,0,40,v3.1-base
+AI Atmosphere Volume,Arnold 大气体积,渲染,Arnold,,0,88,v5-plugin
+ai axf shader,Arnold AxF 着色器,材质,Arnold,AxF 为材质交换格式名,0,110,v5-correction
+ai barndoor,Arnold 挡光板,通用界面,Arnold,,0,40,v3.1-base
+ai blackbody,Arnold 黑体,通用界面,Arnold,,0,40,v3.1-base
+ai bump 2d,Arnold 2D 凹凸,材质,Arnold,,0,110,v5-correction
+ai bump 3d,Arnold 3D 凹凸,材质,Arnold,,0,110,v5-correction
+ai cache,Arnold 缓存,通用界面,Arnold,,0,40,v3.1-base
+ai camera projection,Arnold 相机投影,灯光渲染,Arnold,,0,40,v3.1-base
+ai car paint,Arnold 车漆,材质,Arnold,,0,110,v5-correction
+ai cell noise,Arnold 细胞噪波,材质,Arnold,,0,110,v5-correction
+AI Checkerboard,Arnold 棋盘格,材质,Arnold,,0,88,v5-plugin
+ai clamp,Arnold 钳制,材质,Arnold,,0,110,v5-correction
+ai clip geo,Arnold 几何体裁剪,材质,Arnold,,0,110,v5-correction
+AI Color Convert,Arnold 颜色转换,材质,Arnold,,0,88,v5-plugin
+AI Color Correct,Arnold 颜色校正,材质,Arnold,,0,88,v5-plugin
+ai color jitter,Arnold 颜色抖动,材质,Arnold,,0,110,v5-correction
+ai color to float,Arnold 颜色转浮点,通用界面,Arnold,,0,40,v3.1-base
+ai compare,Arnold 比较,通用界面,Arnold,,0,40,v3.1-base
+ai complement,Arnold 补集,通用界面,Arnold,,0,40,v3.1-base
+ai complex ior,Arnold 复数 IOR,材质,Arnold,,0,40,v3.1-base
+AI Composite,Arnold 合成,材质,Arnold,,0,88,v5-plugin
+ai cross,Arnold 叉积,材质,Arnold,Cross 在向量运算中为叉积,0,110,v5-correction
+AI Curvature,Arnold 曲率,材质,Arnold,,0,88,v5-plugin
+ai custom aovs,Arnold 自定义 AOV,渲染,Arnold,,0,110,v5-correction
+ai dielectric priority,Arnold 介质优先级,材质,Arnold,,0,40,v3.1-base
+AI Divide,Arnold 除法,材质,Arnold,,0,88,v5-plugin
+ai dot,Arnold 点积,材质,Arnold,,0,110,v5-correction
+ai enable matte,Arnold 启用遮罩,通用界面,Arnold,,0,40,v3.1-base
+ai exit to background,Arnold 退出到背景,渲染,Arnold,,0,110,v5-correction
+ai exp,Arnold 指数,通用界面,Arnold,,0,40,v3.1-base
+ai facing ratio,Arnold 朝向比,通用界面,Arnold,,0,40,v3.1-base
+ai flakes,Arnold 金属片,材质,Arnold,,0,110,v5-correction
+ai flat,Arnold 平面着色器,材质,Arnold,aiFlat 为着色器节点,0,110,v5-correction
+ai float to int,Arnold 浮点转整数,通用界面,Arnold,,0,40,v3.1-base
+ai float to matrix,Arnold 浮点转矩阵,通用界面,Arnold,,0,40,v3.1-base
+ai float to rgba,Arnold 浮点转 RGBA,通用界面,Arnold,,0,40,v3.1-base
+ai fog,Arnold 体积雾,材质,Arnold,,0,110,v5-correction
+ai fraction,Arnold 小数部分,材质,Arnold,Fraction 数学节点 = 取小数部分，不是分数,0,110,v5-correction
+ai gobo,Arnold 图案遮光片,灯光,Arnold,,0,110,v5-correction
+AI Image,Arnold 图像,材质,Arnold,,0,88,v5-plugin
+ai indirect diffuse,Arnold 间接漫反射,材质,Arnold,,0,40,v3.1-base
+ai indirect specular,Arnold 间接高光,通用界面,Arnold,,0,40,v3.1-base
+ai internal reflections,Arnold 内部反射,材质,Arnold,,0,40,v3.1-base
+ai is finite,Arnold 有限判断,通用界面,Arnold,,0,40,v3.1-base
+ai lambert,ai lambert,通用界面,Arnold,保留产品名/技术缩写,1,40,v3.1-base
+ai layer float,Arnold 浮点图层,材质,Arnold,,0,110,v5-correction
+ai layer rgba,Arnold RGBA 图层,材质,Arnold,,0,110,v5-correction
+ai layer shader,Arnold 图层着色器,材质,Arnold,,0,110,v5-correction
+AI Length,Arnold 向量长度,材质,Arnold,,0,88,v5-plugin
+ai light blocker,Arnold 遮光板,灯光渲染,Arnold,,0,40,v3.1-base
+ai light decay,Arnold 灯光衰减,灯光,Arnold,,0,110,v5-correction
+ai log,Arnold 对数,通用界面,Arnold,,0,40,v3.1-base
+ai material xshader,Arnold MaterialX 着色器,材质,Arnold,,0,110,v5-correction
+ai matrix interpolate,Arnold 矩阵插值,通用界面,Arnold,,0,40,v3.1-base
+AI Matrix Multiply Vector,Arnold 矩阵乘向量,材质,Arnold,,0,88,v5-plugin
+AI Matrix Transform,Arnold 矩阵变换,材质,Arnold,,0,88,v5-plugin
+ai matte,Arnold 遮罩,渲染,Arnold,,0,110,v5-correction
+ai matte color,Arnold 遮罩颜色,通用界面,Arnold,,0,40,v3.1-base
+ai max,Arnold 最大值,通用界面,Arnold,,0,40,v3.1-base
+AI Mesh Light,Arnold 网格灯光,灯光,Arnold,,0,88,v5-plugin
+ai min,Arnold 最小值,通用界面,Arnold,,0,40,v3.1-base
+ai mix shader,Arnold 混合着色器,材质,Arnold,,0,110,v5-correction
+ai modulo,Arnold 取模,通用界面,Arnold,,0,40,v3.1-base
+ai motion vector,Arnold 运动向量,动画,Arnold,,0,40,v3.1-base
+AI Multiply,Arnold 乘法,材质,Arnold,,0,88,v5-plugin
+ai negate,Arnold 取反,通用界面,Arnold,,0,40,v3.1-base
+ai noise,Arnold 噪波,材质,Arnold,,0,110,v5-correction
+ai normal map,Arnold 法线贴图,材质,Arnold,,0,110,v5-correction
+AI Normalize,Arnold 归一化,材质,Arnold,,0,88,v5-plugin
+ai osl shader,Arnold OSL 着色器,材质,Arnold,,0,110,v5-correction
+ai override,Arnold 覆盖,通用界面,Arnold,,0,40,v3.1-base
+ai passthrough,Arnold 直通,通用界面,Arnold,,0,40,v3.1-base
+ai photometric light,Arnold 光度学灯光,灯光,Arnold,,0,110,v5-correction
+AI Physical Sky,Arnold 物理天空,灯光,Arnold,,0,88,v5-plugin
+AI Pow,Arnold 幂运算,材质,Arnold,,0,88,v5-plugin
+AI Ramp,Arnold 渐变,材质,Arnold,,0,88,v5-plugin
+ai ramp float,Arnold 浮点渐变,材质,Arnold,,0,110,v5-correction
+ai ramp rgb,Arnold RGB 渐变,材质,Arnold,,0,110,v5-correction
+ai random,Arnold 随机,通用界面,Arnold,,0,40,v3.1-base
+ai range,Arnold 范围重映射,材质,Arnold,,0,110,v5-correction
+ai ray switch,Arnold 光线切换,材质,Arnold,,0,110,v5-correction
+ai read float,Arnold 读取浮点,通用界面,Arnold,,0,40,v3.1-base
+ai read int,Arnold 读取整数,通用界面,Arnold,,0,40,v3.1-base
+ai read rgb,Arnold 读取 RGB,通用界面,Arnold,,0,40,v3.1-base
+ai read rgba,Arnold 读取 RGBA,通用界面,Arnold,,0,40,v3.1-base
+ai reciprocal,Arnold 倒数,通用界面,Arnold,,0,40,v3.1-base
+ai rgb to vector,Arnold RGB 转向量,通用界面,Arnold,,0,40,v3.1-base
+ai rgba to float,Arnold RGBA 转浮点,通用界面,Arnold,,0,40,v3.1-base
+ai round corners,Arnold 圆角,材质,Arnold,,0,110,v5-correction
+ai shadow matte,Arnold 阴影遮罩,渲染,Arnold,,0,110,v5-correction
+ai shuffle,Arnold 通道重组,材质,Arnold,,0,110,v5-correction
+ai sign,Arnold 符号,通用界面,Arnold,,0,40,v3.1-base
+AI Sky,Arnold 天空,灯光,Arnold,,0,88,v5-plugin
+ai sky dome light,Arnold 天空穹顶光,灯光,Arnold,,0,110,v5-correction
+AI Skydome Light,Arnold 天空穹顶光,灯光,Arnold,,0,88,v5-plugin
+ai space transform,Arnold 空间变换,材质,Arnold,,0,110,v5-correction
+ai specular,Arnold 镜面反射,Maya 核心,Arnold,,0,60,v4.1-pro
+AI Sqrt,Arnold 平方根,材质,Arnold,,0,88,v5-plugin
+ai standard hair,Arnold 标准毛发材质,材质,Arnold,,0,110,v5-correction
+ai standard surface,Arnold 标准曲面材质,材质,Arnold,,0,110,v5-correction
+ai standard volume,Arnold 标准体积材质,材质,Arnold,,0,110,v5-correction
+ai state float,Arnold 状态浮点,通用界面,Arnold,,0,40,v3.1-base
+ai state int,Arnold 状态整数,通用界面,Arnold,,0,40,v3.1-base
+ai state vector,Arnold 状态向量,通用界面,Arnold,,0,40,v3.1-base
+ai subsurface,Arnold 次表面,材质,Arnold,,0,60,v4.1-pro
+ai subsurface type,Arnold 次表面类型,材质,Arnold,,0,40,v3.1-base
+AI Subtract,Arnold 减法,材质,Arnold,,0,88,v5-plugin
+ai surface shader,Arnold 曲面着色器,材质,Arnold,,0,110,v5-correction
+ai switch,Arnold 切换,通用界面,Arnold,,0,40,v3.1-base
+ai thin film,Arnold 薄膜,材质,Arnold,,0,110,v5-correction
+ai toon,Arnold 卡通着色器,材质,Arnold,,0,110,v5-correction
+ai trace set,Arnold 追踪集,渲染,Arnold,Trace Set 在 Arnold 中常译作追踪集,0,110,v5-correction
+ai transmission,Arnold 透射,材质,Arnold,,0,60,v4.1-pro
+ai transmit aovs,Arnold 传输 AOV,灯光渲染,Arnold,,0,40,v3.1-base
+ai trigo,Arnold 三角函数,材质,Arnold,,0,110,v5-correction
+ai triplanar,Arnold 三平面映射,材质,Arnold,,0,110,v5-correction
+ai two sided,Arnold 双面,通用界面,Arnold,,0,40,v3.1-base
+ai user data bool,Arnold 用户数据布尔,通用界面,Arnold,,0,40,v3.1-base
+ai user data color,Arnold 用户数据颜色,材质,Arnold,,0,110,v5-correction
+ai user data float,Arnold 用户数据浮点,材质,Arnold,,0,110,v5-correction
+ai user data int,Arnold 用户数据整数,材质,Arnold,,0,110,v5-correction
+ai user data string,Arnold 用户数据字符串,材质,Arnold,,0,110,v5-correction
+ai user data vec 2,Arnold 用户数据二维向量,材质,Arnold,,0,110,v5-correction
+ai user data vector,Arnold 用户数据向量,材质,Arnold,,0,110,v5-correction
+ai user options,Arnold 用户选项,通用界面,Arnold,,0,40,v3.1-base
+ai utility,Arnold 工具着色器,材质,Arnold,,0,110,v5-correction
+ai uv projection,Arnold UV 投影,材质,Arnold,,0,110,v5-correction
+ai uv transform,Arnold UV 变换,材质,Arnold,,0,110,v5-correction
+ai vector map,Arnold 向量贴图,材质,Arnold,,0,110,v5-correction
+ai vector to rgb,Arnold 向量转 RGB,通用界面,Arnold,,0,40,v3.1-base
+ai volume sample float,Arnold 体积采样浮点,材质,Arnold,,0,110,v5-correction
+ai volume sample rgb,Arnold 体积采样 RGB,材质,Arnold,,0,110,v5-correction
+ai volume shader,Arnold 体积着色器,材质,Arnold,,0,110,v5-correction
+ai wireframe,Arnold 线框着色器,材质,Arnold,,0,110,v5-correction
+ai write color,Arnold 写入颜色,通用界面,Arnold,,0,40,v3.1-base
+ai write float,Arnold 写入浮点,通用界面,Arnold,,0,40,v3.1-base
+ai write int,Arnold 写入整数,通用界面,Arnold,,0,40,v3.1-base
+ai write rgba,Arnold 写入 RGBA,通用界面,Arnold,,0,40,v3.1-base
+ai write vector,Arnold 写入向量,通用界面,Arnold,,0,40,v3.1-base
+Aim Constraint,目标约束,绑定,Maya,,0,90,v5-curated
+air,空气,Maya 核心,Maya,,0,60,v4.1-pro
+Alembic,Alembic,流程,通用,缓存格式名,1,100,v5-protected
+all,全部,通用界面,Maya,,0,40,v3.1-base
+Alpha,Alpha,通用,通用,通道名,1,100,v5-protected
+Always,始终,界面,Bifrost,选项：始终执行,0,90,v5-curated
+Always Reroute the Selection,始终重路由选择,流程,Flow,,0,88,v5-plugin
+Ambient Light,环境光,灯光,Maya,,0,90,v5-curated
+Ambient Occlusion,环境光遮蔽,渲染,Maya,,0,90,v5-curated
+anim layer,动画层,动画,Maya,,0,60,v4.1-pro
+Animation,Animation,动画,Maya,菜单标题/模块名,1,100,v5-protected
+Animation Clip,动画片段,动画,Maya,,0,90,v5-curated
+Animation Layer,动画层,动画,Maya,,0,90,v5-curated
+Animation Layers,动画层,动画,Maya,,0,90,v5-curated
+Anisotropic Rotation,各向异性旋转,材质,Maya,,0,90,v5-curated
+Anisotropy,各向异性,材质,Maya,,0,90,v5-curated
+AOV,AOV,渲染,通用,渲染通道缩写,1,100,v5-protected
+AOVs,AOV 渲染通道,渲染,Maya,,0,90,v5-curated
+append to polygon,追加多边形,建模,Maya,,0,60,v4.1-pro
+Applications,应用程序,界面,Maya,,0,90,v5-curated
+Apply,应用,界面,通用,,0,90,v5-curated
+Apply Multiple Object Properties Nodes to Selection,对选定对象应用多个对象属性节点,渲染,V-Ray,,0,88,v5-plugin
+Apply Multiple Shadow Catchers to Selection,对选定对象应用多个 Shadow Catcher,渲染,V-Ray,,0,88,v5-plugin
+Apply Multiple VRayDisplacement to Selection,对选定对象应用多个 VRayDisplacement 节点,渲染,V-Ray,,0,88,v5-plugin
+Apply Multiple VRayNURBSTessellation to Selection,对选定对象应用多个 VRayNURBSTessellation 节点,渲染,V-Ray,,0,88,v5-plugin
+Apply Multiple VRayRenderableCurve to Selection,对选定对象应用多个 VRayRenderableCurve 节点,渲染,V-Ray,,0,88,v5-plugin
+Apply Single Object Properties Node to Selection,对选定对象应用单个对象属性节点,渲染,V-Ray,,0,88,v5-plugin
+Apply single object properties nodes to selection,对选定对象应用单个对象属性节点,渲染,V-Ray,,0,88,v5-plugin
+Apply Single Shadow Catcher to Selection,对选定对象应用单个 Shadow Catcher,渲染,V-Ray,,0,88,v5-plugin
+Apply single V-Ray displacement node to selection,对选定对象应用单个 V-Ray 置换节点,渲染,V-Ray,,0,88,v5-plugin
+Apply single V-Ray NURBS tessellation node to selection,对选定对象应用单个 V-Ray NURBS 镶嵌细分节点,渲染,V-Ray,,0,88,v5-plugin
+Apply single V-Ray renderable curve node to selection,对选定对象应用单个 V-Ray 可渲染曲线节点,渲染,V-Ray,,0,88,v5-plugin
+Apply Single VRayDisplacement Node to Selection,对选定对象应用单个 VRayDisplacement 节点,渲染,V-Ray,,0,88,v5-plugin
+Apply Single VRayNURBSTessellation Node to Selection,对选定对象应用单个 VRayNURBSTessellation 节点,渲染,V-Ray,,0,88,v5-plugin
+Apply single VRayNURBSTessellation to selection,对选定对象应用单个 VRayNURBSTessellation 节点,渲染,V-Ray,,0,88,v5-plugin
+Apply Single VRayRenderableCurve Node to Selection,对选定对象应用单个 VRayRenderableCurve 节点,渲染,V-Ray,,0,88,v5-plugin
+Apply single VRayRenderableCurve to selection,对选定对象应用单个 VRayRenderableCurve 节点,渲染,V-Ray,,0,88,v5-plugin
+arc,弧,通用界面,Maya,,0,40,v3.1-base
+arc deformer,弧形变形器,绑定,Maya,,0,40,v3.1-base
+Archive V-Ray Scene,归档 V-Ray 场景,流程,V-Ray,,0,88,v5-plugin
+Area Light,面光源,灯光,Maya,,0,90,v5-curated
+Arnold,Arnold,渲染,Arnold,产品名,1,100,v5-protected
+arnold answers,Arnold 技术问答,界面,Arnold,,0,110,v5-correction
+Arnold Community,Arnold 社区,界面,Arnold,,0,88,v5-plugin
+Arnold Denoiser,Arnold 降噪器,渲染,Arnold,,0,88,v5-plugin
+arnold denoiser (noice),Arnold 降噪器（Noice）,渲染,Arnold,Noice 为 Arnold 自带降噪器,0,110,v5-correction
+Arnold for Maya Forum,Arnold for Maya 论坛,界面,Arnold,,0,88,v5-plugin
+arnold light,Arnold 灯光,灯光,Arnold,,0,110,v5-correction
+arnold light filter,Arnold 灯光滤镜,灯光,Arnold,,0,110,v5-correction
+arnold renderer website,Arnold 渲染器网站,界面,Arnold,,0,110,v5-correction
+Arnold RenderView,Arnold 渲染视图,渲染,Arnold,,0,88,v5-plugin
+arnold shader surface,Arnold 曲面着色器,材质,Arnold,,0,110,v5-correction
+arnold shader volume,Arnold 体积着色器,材质,Arnold,,0,110,v5-correction
+arnold texture,Arnold 纹理,材质,Arnold,,0,110,v5-correction
+arnold texture environment,Arnold 环境纹理,材质,Arnold,,0,110,v5-correction
+arnold utility aov,Arnold AOV 工具,材质,Arnold,,0,110,v5-correction
+arnold utility conversion,Arnold 转换工具,材质,Arnold,,0,110,v5-correction
+arnold utility math,Arnold 数学工具,材质,Arnold,,0,110,v5-correction
+arnold utility shader,Arnold 工具着色器,材质,Arnold,,0,110,v5-correction
+arnold utility user data,Arnold 用户数据工具,材质,Arnold,,0,110,v5-correction
+arnold utility volume,Arnold 体积工具,材质,Arnold,,0,110,v5-correction
+array,数组,灯光渲染,Maya,,0,60,v4.1-pro
+ASS,ASS,流程,Arnold,Arnold 场景格式,1,100,v5-protected
+Asset,资产,流程,Maya,,0,90,v5-curated
+Assets,资产,流程,Maya,,0,90,v5-curated
+assign islands to free group,分配孤岛到空闲组,通用界面,Maya,,0,40,v3.1-base
+assign islands to group,分配孤岛到组,通用界面,Maya,,0,40,v3.1-base
+assign material,指定材质,材质,Maya,,0,60,v4.1-pro
+Assign Material RedshiftCarPaint,指定材质 RedshiftCarPaint,材质,Redshift,,0,88,v5-plugin
+Assign Material RedshiftHair,指定材质 RedshiftHair,材质,Redshift,,0,88,v5-plugin
+Assign Material RedshiftIncandescent,指定材质 RedshiftIncandescent,材质,Redshift,,0,88,v5-plugin
+Assign Material RedshiftMaterial,指定材质 RedshiftMaterial,材质,Redshift,,0,88,v5-plugin
+Assign Material RedshiftMaterialBlender,指定材质 RedshiftMaterialBlender,材质,Redshift,,0,88,v5-plugin
+Assign Material RedshiftVolume,指定材质 RedshiftVolume,材质,Redshift,,0,88,v5-plugin
+assign material rscarpaint,指定材质 RedshiftCarPaint,材质,Redshift,,0,110,v5-correction
+assign material rshair,指定材质 RedshiftHair,材质,Redshift,,0,110,v5-correction
+assign material rsincandescent,指定材质 RedshiftIncandescent,材质,Redshift,,0,110,v5-correction
+assign material rsmaterial,指定材质 RedshiftMaterial,材质,Redshift,,0,110,v5-correction
+assign material rsmaterialblender,指定材质 RedshiftMaterialBlender,材质,Redshift,,0,110,v5-correction
+assign material rsvolume,指定材质 RedshiftVolume,材质,Redshift,,0,110,v5-correction
+Assign Multiple V-Ray Bake Options to Selection,对选定对象指定多个 V-Ray 烘焙选项,渲染,V-Ray,,0,88,v5-plugin
+assign new material,指定新材质,材质,Maya,,0,60,v4.1-pro
+Assign RedshiftMaterial to Selection,对选定对象指定 RedshiftMaterial,材质,Redshift,,0,88,v5-plugin
+assign rsmaterial to selection,对选定对象指定 RedshiftMaterial,材质,Redshift,,0,110,v5-correction
+Assign Single V-Ray Bake Options to Selection,对选定对象指定单个 V-Ray 烘焙选项,渲染,V-Ray,,0,88,v5-plugin
+Attribute,属性,界面,Maya,,0,90,v5-curated
+Attribute Editor,属性编辑器,界面,Maya,,0,90,v5-curated
+Attribute Spread Sheet,属性总表,界面,Maya,,0,90,v5-curated
+Attributes,属性,界面,Maya,,0,90,v5-curated
+Auto Tangent,自动切线,动画,Maya,,0,90,v5-curated
+Autodesk,Autodesk,通用,Maya,品牌名,1,100,v5-protected
+Autodesk Account,Autodesk Account,界面,Maya,品牌服务名,1,100,v5-protected
+Autodesk App Store,Autodesk App Store,界面,Maya,品牌服务名,1,100,v5-protected
+Autodesk Assistant,Autodesk Assistant,界面,Maya,产品名,1,100,v5-protected
+Automatic,自动,界面,通用,,0,90,v5-curated
+Automatic Mapping,自动映射,UV,Maya,,0,90,v5-curated
+average,平均,通用界面,Maya,,0,40,v3.1-base
+Average Vertices,平均顶点,建模,Maya,,0,90,v5-curated
+Back,返回,界面,通用,,0,90,v5-curated
+back-lighting/translucency,逆光/半透明,灯光渲染,Maya,,0,40,v3.1-base
+Backface Culling,背面剔除,建模,Maya,,0,90,v5-curated
+bake,烘焙,通用界面,Maya,,0,40,v3.1-base
+Bake Animation,烘焙动画,动画,Maya,,0,90,v5-curated
+Bake Pivot,烘焙枢轴,建模,Maya,,0,90,v5-curated
+bake selected geometry,烘焙选定几何体,界面,Maya,,0,40,v3.1-base
+Bake Simulation,烘焙模拟,动画,Maya,,0,90,v5-curated
+Bake with V-Ray,使用 V-Ray 烘焙,渲染,V-Ray,,0,88,v5-plugin
+Bake with V-Ray...,使用 V-Ray 烘焙...,渲染,V-Ray,,0,88,v5-plugin
+bake...,烘焙...,通用界面,Maya,,0,40,v3.1-base
+baking,烘焙中,通用界面,Maya,,0,40,v3.1-base
+Base,基础,材质,Maya,材质基础层/基础权重,0,90,v5-curated
+Base Color,基础颜色,材质,Maya,,0,90,v5-curated
+base properties,基础属性,通用界面,Maya,,0,40,v3.1-base
+Base Weight,基础权重,材质,Maya,,0,90,v5-curated
+Batch Render,批处理渲染,渲染,Maya,,0,90,v5-curated
+Beauty Pass,主渲染通道,渲染,Maya,,0,90,v5-curated
+Bend,弯曲,绑定,Maya,,0,90,v5-curated
+Bevel,倒角,建模,Maya,,0,90,v5-curated
+Bevel Edge,倒角边,建模,Maya,,0,90,v5-curated
+Bevel Face,倒角面,建模,Maya,,0,90,v5-curated
+bif cache,Bifrost 缓存,通用界面,Bifrost,,0,40,v3.1-base
+Bifrost,Bifrost,动力学,Bifrost,产品名,1,100,v5-protected
+Bifrost Browser,Bifrost 浏览器,动力学,Bifrost,,0,90,v5-curated
+bifrost fluids,Bifrost 流体,动力学,Bifrost,,0,110,v5-correction
+bifrost graph,Bifrost 图表,动力学,Bifrost,,0,110,v5-correction
+Bifrost Graph Editor,Bifrost 图表编辑器,动力学,Bifrost,,0,88,v5-plugin
+Bifrost Rigging,Bifrost 绑定,绑定,Bifrost,,0,90,v5-curated
+BifrostRigging: Create Rig From Modules Options,BifrostRigging：从模块创建绑定选项,绑定,Bifrost,,0,88,v5-plugin
+bind patches,绑定面片,绑定,Maya,,0,40,v3.1-base
+Bind Pose,绑定姿势,绑定,Maya,,0,90,v5-curated
+Bind Skin,绑定蒙皮,绑定,Maya,,0,90,v5-curated
+Birail,双轨成型,建模,Maya,,0,90,v5-curated
+Bit Depth,位深度,渲染,Maya,,0,90,v5-curated
+blend colors,混合颜色,Maya 核心,Maya,,0,60,v4.1-pro
+Blend Shape,混合变形,绑定,Maya,,0,90,v5-curated
+Blendshape,混合变形,绑定,Maya,,0,90,v5-curated
+Blinn,Blinn,材质,Maya,材质类型名,1,100,v5-protected
+Blue Pencil,Blue Pencil,界面,Maya,内置工具名,1,100,v5-protected
+Bokeh,散景,渲染,Maya,,0,90,v5-curated
+Boolean,布尔运算,建模,Maya,,0,90,v5-curated
+border,边界,通用界面,Maya,,0,40,v3.1-base
+boss,boss,通用界面,Maya,保留产品名/技术缩写,1,40,v3.1-base
+bounding box,边界框,Maya 核心,Maya,,0,60,v4.1-pro
+BRDF,BRDF,材质,通用,双向反射分布函数,1,100,v5-protected
+Breakdown,分解关键帧,动画,Maya,,0,90,v5-curated
+Breakdown Key,分解关键帧,动画,Maya,,0,90,v5-curated
+Bridge,桥接,建模,Maya,,0,90,v5-curated
+Browse,浏览,界面,通用,,0,90,v5-curated
+BSDF,BSDF,材质,通用,双向散射分布函数,1,100,v5-protected
+Bulge,膨胀,绑定,Maya,,0,90,v5-curated
+bump input,凹凸输入,材质,Maya,,0,40,v3.1-base
+Bump Map,凹凸贴图,材质,Maya,,0,90,v5-curated
+cache,缓存,Maya 核心,Maya,,0,60,v4.1-pro
+cache playback,缓存播放,动画,Maya,,0,60,v4.1-pro
+Camera,摄影机,相机,Maya,,0,90,v5-curated
+camera based,基于摄像机,灯光渲染,Maya,,0,60,v4.1-pro
+camera samples,摄像机采样,灯光渲染,Maya,,0,60,v4.1-pro
+Camera-Based Mapping,基于摄影机的映射,UV,Maya,,0,90,v5-curated
+Cameras,摄影机,相机,Maya,,0,90,v5-curated
+Cancel,取消,界面,通用,,0,90,v5-curated
+Cast Shadows,投射阴影,灯光,Maya,,0,90,v5-curated
+Caustics,焦散,渲染,Maya,,0,90,v5-curated
+Center Pivot,居中枢轴,建模,Maya,,0,90,v5-curated
+Channel,通道,界面,Maya,,0,90,v5-curated
+Channel Box,通道盒,界面,Maya,,0,90,v5-curated
+channel box attribute,通道盒属性,Maya 核心,Maya,,0,60,v4.1-pro
+Channels,通道,界面,Maya,,0,90,v5-curated
+Chaos,Chaos,流程,Chaos,品牌名,1,100,v5-protected
+Chaos Account,Chaos 账户,界面,Chaos,,0,88,v5-plugin
+Chaos Cloud,Chaos Cloud,流程,Chaos,产品名,1,100,v5-protected
+Chaos Cosmos,Chaos Cosmos,流程,Chaos,产品名,1,100,v5-protected
+Chaos Cosmos Browser,Chaos Cosmos 资源浏览器,流程,Chaos,,0,88,v5-plugin
+Chaos Notifications,Chaos 通知,界面,Chaos,,0,88,v5-plugin
+Chaos Scatter,Chaos Scatter,建模,Chaos,产品名,1,100,v5-protected
+Chaos Scatter Lister,Chaos Scatter 列表,建模,Chaos,,0,88,v5-plugin
+Chaos Vantage,Chaos Vantage,流程,Chaos,产品名,1,100,v5-protected
+Chaos Vantage Live-Link Settings,Chaos Vantage 实时链接设置,流程,Chaos,,0,88,v5-plugin
+Chaos Veras,Chaos Veras,流程,Chaos,产品名,1,100,v5-protected
+check,检查,通用界面,Maya,,0,40,v3.1-base
+Check for Missing Chaos Cosmos Assets,检查缺失的 Chaos Cosmos 资产,流程,Chaos,,0,88,v5-plugin
+Checker Map,棋盘格贴图,材质,Maya,,0,90,v5-curated
+child,子级,Maya 核心,Maya,,0,60,v4.1-pro
+Circularize,圆化,建模,Maya,,0,90,v5-curated
+clamp,钳制,Maya 核心,Maya,,0,60,v4.1-pro
+Clamped Tangent,钳制切线,动画,Maya,,0,90,v5-curated
+cleanup,清理,Maya 核心,Maya,,0,60,v4.1-pro
+clear,清除,界面,Maya,,0,60,v4.1-pro
+clear events,清除事件,界面,Maya,,0,40,v3.1-base
+clear preview,清除预览,界面,Maya,,0,40,v3.1-base
+clip,片段,动画,Maya,,0,60,v4.1-pro
+clipping planes,裁剪平面,动画,Maya,,0,60,v4.1-pro
+Close,关闭,界面,通用,,0,90,v5-curated
+Clump,聚束,毛发,XGen,,0,90,v5-curated
+Clump Brush,聚束笔刷,毛发,XGen,,0,90,v5-curated
+Cluster Deformer,簇变形器,绑定,Maya,,0,90,v5-curated
+Coat,涂层,材质,Maya,,0,90,v5-curated
+coat brdf,涂层 BRDF,材质,Maya,,0,40,v3.1-base
+Coat Color,涂层颜色,材质,Maya,,0,90,v5-curated
+coat direct,涂层直接光,材质,Maya,,0,40,v3.1-base
+coat fresnel mode,涂层菲涅尔模式,材质,Maya,,0,40,v3.1-base
+coat indirect,涂层间接光,材质,Maya,,0,40,v3.1-base
+Coat IOR,涂层折射率,材质,Maya,,0,90,v5-curated
+coat is glossiness,涂层使用光泽度,材质,Maya,,0,40,v3.1-base
+Coat Normal,涂层法线,材质,Maya,,0,90,v5-curated
+coat reflectivity,涂层反射率,材质,Maya,,0,40,v3.1-base
+Coat Roughness,涂层粗糙度,材质,Maya,,0,90,v5-curated
+coat samples,涂层采样数,灯光渲染,Maya,,0,40,v3.1-base
+coat thickness,涂层厚度,材质,Maya,,0,40,v3.1-base
+coat transmittance,涂层透射率,材质,Maya,,0,40,v3.1-base
+Coat Weight,涂层权重,材质,Maya,,0,90,v5-curated
+collapse,折叠,建模,Maya,Collapse Edge = 折叠边，不是『坍塌』,0,110,v5-correction
+Collapse Edge,折叠边,建模,Maya,,0,90,v5-curated
+Collapse Face,折叠面,建模,Maya,,0,90,v5-curated
+collapse loop to number,按数量折叠循环边,建模,Maya,,0,110,v5-correction
+Collider,碰撞体,动力学,Maya,,0,90,v5-curated
+Collision,碰撞,动力学,Maya,,0,90,v5-curated
+color,颜色,通用界面,Maya,,0,40,v3.1-base
+Color Depth,色彩深度,渲染,Maya,,0,90,v5-curated
+Color Management,色彩管理,渲染,Maya,,0,90,v5-curated
+Color Settings,颜色设置,界面,Maya,,0,90,v5-curated
+Color Space,色彩空间,渲染,Maya,,0,90,v5-curated
+Color Temperature,色温,灯光,Maya,,0,90,v5-curated
+Comb Brush,梳理笔刷,毛发,XGen,,0,90,v5-curated
+Combine,合并对象,建模,Maya,,0,90,v5-curated
+Combine Meshes,合并网格,建模,Maya,,0,90,v5-curated
+combined depth,综合深度,通用界面,Maya,,0,40,v3.1-base
+Command Line,命令行,界面,Maya,,0,90,v5-curated
+Comment,注释,界面,通用,,0,90,v5-curated
+Comments,注释,界面,通用,,0,90,v5-curated
+Component Editor,组件编辑器,界面,Maya,,0,90,v5-curated
+Component Mode,组件模式,建模,Maya,,0,90,v5-curated
+compound attribute,复合属性,Maya 核心,Maya,,0,60,v4.1-pro
+condition,条件,Maya 核心,Maya,,0,60,v4.1-pro
+conform,统一法线方向,建模,Maya,,0,110,v5-correction
+Conform Normals,统一法线方向,建模,Maya,,0,90,v5-curated
+Connect,连接,建模,Maya,,0,90,v5-curated
+connect components,连接组件,Maya 核心,Maya,,0,60,v4.1-pro
+connection,连接,Maya 核心,Maya,,0,60,v4.1-pro
+Connection Editor,连接编辑器,界面,Maya,,0,90,v5-curated
+connections,连接,Maya 核心,Maya,,0,60,v4.1-pro
+Constraint,约束,绑定,Maya,,0,90,v5-curated
+Constraints,约束,绑定,Maya,,0,90,v5-curated
+Construction History,构造历史,建模,Maya,,0,90,v5-curated
+Content Browser,内容浏览器,界面,Maya,,0,90,v5-curated
+Continue,继续,界面,通用,,0,90,v5-curated
+Contrast,对比度,渲染,Maya,,0,90,v5-curated
+control rig,控制绑定,绑定,Maya,,0,60,v4.1-pro
+controller,控制器,Maya 核心,Maya,,0,60,v4.1-pro
+Convert All Standard Surface to OpenPBR Surface,将全部标准曲面材质转换为 OpenPBR Surface,材质,Arnold,OpenPBR Surface 为材质规范名，保留英文,0,88,v5-plugin
+Convert Legacy Shaders to Arnold,将旧版着色器转换为 Arnold,材质,Arnold,,0,88,v5-plugin
+convert primitives to polygons,转换基本体为多边形,建模,Maya,,0,40,v3.1-base
+Convert Scene for V-Ray,为 V-Ray 转换场景,流程,V-Ray,,0,88,v5-plugin
+Convert Selected Standard Surface to OpenPBR Surface,将选定的标准曲面材质转换为 OpenPBR Surface,材质,Arnold,OpenPBR Surface 为材质规范名，保留英文,0,88,v5-plugin
+Convert Shaders to Arnold,将着色器转换为 Arnold,材质,Arnold,,0,88,v5-plugin
+Convert To New V-Ray Proxy Node,转换为新的 V-Ray 代理节点,流程,V-Ray,,0,88,v5-plugin
+Convert to Redshift Proxy,转换为 Redshift 代理,流程,Redshift,,0,88,v5-plugin
+Copy,复制,界面,通用,,0,90,v5-curated
+Copy Skin Weights,复制蒙皮权重,绑定,Maya,,0,90,v5-curated
+Crease,折痕,建模,Maya,,0,90,v5-curated
+Crease Edge,折痕边,建模,Maya,,0,90,v5-curated
+crease set,折痕集,Maya 核心,Maya,,0,60,v4.1-pro
+Create,创建,界面,通用,,0,90,v5-curated
+Create a StandIn to Load a .ass File,创建 StandIn 以加载 .ass 文件,流程,Arnold,,0,88,v5-plugin
+Create an Arnold Area Light (Quad/Cylinder/Disk),创建 Arnold 面光源（四边形/圆柱/圆盘）,灯光,Arnold,,0,88,v5-plugin
+Create an Arnold Skydome w/ Physical Sky Illumination,创建带物理天空照明的 Arnold 天空穹顶光,灯光,Arnold,,0,88,v5-plugin
+Create Area Light,创建面光源,灯光,Maya,,0,90,v5-curated
+create bake set,创建烘焙集,界面,Maya,,0,40,v3.1-base
+create cache,创建缓存,界面,Maya,,0,60,v4.1-pro
+Create Chaos Scatter,创建 Chaos Scatter,建模,Chaos,,0,88,v5-plugin
+create curve set,创建曲线集,建模,Maya,,0,40,v3.1-base
+create description,创建描述,界面,Maya,,0,40,v3.1-base
+Create Directional Light,创建平行光,灯光,Maya,,0,90,v5-curated
+create dome light,创建穹顶光,灯光渲染,Maya,,0,40,v3.1-base
+create ies light,创建 IES 灯,灯光渲染,Maya,,0,40,v3.1-base
+Create Interactive Groom Splines,创建交互式梳理样条,毛发,XGen,,0,90,v5-curated
+create material,创建材质,材质,Maya,,0,60,v4.1-pro
+Create Matte Parameters Node for Selection,为选定对象创建遮罩参数节点,渲染,Arnold,,0,88,v5-plugin
+Create Mesh Light,创建网格灯光,灯光,Maya,,0,90,v5-curated
+Create Mesh Parameters Node for Selection,为选定对象创建网格参数节点,渲染,Arnold,,0,88,v5-plugin
+create physical light,创建物理灯光,灯光,Maya,,0,110,v5-correction
+Create Point Light,创建点光源,灯光,Maya,,0,90,v5-curated
+Create Polygon Primitives,创建多边形基本体,建模,Maya,,0,90,v5-curated
+create portal light,创建门户灯光,灯光,Maya,,0,110,v5-correction
+create redshift bake set for selection,为选定对象创建 Redshift 烘焙集,渲染,Redshift,,0,110,v5-correction
+Create Redshift Curve Set,创建 Redshift 曲线集,渲染,Redshift,,0,88,v5-plugin
+Create Redshift Object ID Node for Selection,为选定对象创建 Redshift 对象 ID 节点,渲染,Redshift,,0,88,v5-plugin
+Create Redshift Proxy,创建 Redshift 代理,流程,Redshift,,0,88,v5-plugin
+create redshift trace set,创建 Redshift 追踪集,渲染,Redshift,,0,110,v5-correction
+Create Redshift Volume,创建 Redshift 体积,渲染,Redshift,,0,88,v5-plugin
+create redshift volume shape,创建 Redshift 体积形状,渲染,Redshift,,0,110,v5-correction
+create redshift volume shape w/ material,创建带材质的 Redshift 体积形状,渲染,Redshift,,0,110,v5-correction
+Create Skydome Light,创建天空穹顶光,灯光,Maya,,0,90,v5-curated
+Create Spot Light,创建聚光灯,灯光,Maya,,0,90,v5-curated
+create sun sky,创建太阳和天空,界面,Maya,,0,40,v3.1-base
+Create UV Shell,创建 UV 壳,UV,Maya,,0,90,v5-curated
+Create V-Ray Clipper,创建 V-Ray 剖切器,渲染,V-Ray,,0,88,v5-plugin
+Create V-Ray Decal,创建 V-Ray 贴花,材质,V-Ray,,0,88,v5-plugin
+Create V-Ray Enmesh,创建 V-Ray Enmesh 网格散布,建模,V-Ray,,0,88,v5-plugin
+Create V-Ray Gaussian Splat,创建 V-Ray 高斯泼溅,渲染,V-Ray,,0,88,v5-plugin
+Create V-Ray Plane,创建 V-Ray 平面,建模,V-Ray,,0,88,v5-plugin
+Create V-Ray PluginNode,创建 V-Ray 插件节点,材质,V-Ray,,0,88,v5-plugin
+Create V-Ray Proxy,创建 V-Ray 代理,流程,V-Ray,,0,88,v5-plugin
+Create V-Ray Toon,创建 V-Ray 卡通,材质,V-Ray,,0,88,v5-plugin
+Create V-Ray Volume Grid,创建 V-Ray 体积网格,渲染,V-Ray,,0,88,v5-plugin
+Crop Window,裁剪窗口,渲染,通用,,0,88,v5-plugin
+cross product,叉积,Maya 核心,Maya,,0,60,v4.1-pro
+cryptomatte,cryptomatte,通用界面,Maya,保留产品名,1,60,v4.1-pro
+CUDA,CUDA,渲染,通用,技术名,1,100,v5-protected
+cull primitives,剔除基本体,通用界面,Maya,,0,40,v3.1-base
+current render only,仅当前渲染,灯光渲染,Maya,,0,40,v3.1-base
+current stage,当前阶段,通用界面,Maya,,0,40,v3.1-base
+Current Time,当前时间,动画,Maya,,0,90,v5-curated
+Curve,曲线,建模,Maya,,0,90,v5-curated
+curve collector,曲线收集器,建模,Maya,,0,40,v3.1-base
+curve sets,曲线集,建模,Maya,,0,40,v3.1-base
+Curves,曲线,建模,Maya,,0,90,v5-curated
+Custom,自定义,通用,Maya,,0,90,v5-curated
+Custom AOV,自定义 AOV,渲染,Maya,,0,90,v5-curated
+Cut,剪切,界面,通用,,0,90,v5-curated
+Cut Brush,切割笔刷,毛发,XGen,,0,90,v5-curated
+Cut UV Edges,切割 UV 边,UV,Maya,,0,90,v5-curated
+Cycle,循环,动画,Maya,,0,90,v5-curated
+Cylindrical Mapping,圆柱映射,UV,Maya,,0,90,v5-curated
+debug,调试,通用界面,Maya,,0,40,v3.1-base
+decouple iorfrom roughness,解耦 IOR 与粗糙度,材质,Maya,,0,40,v3.1-base
+Default,默认,通用,Maya,,0,90,v5-curated
+default value,默认值,Maya 核心,Maya,,0,60,v4.1-pro
+Define a Crop Window,定义裁剪窗口,渲染,V-Ray,V-Ray VFB 区域渲染,0,88,v5-plugin
+Delete,删除,界面,通用,,0,90,v5-curated
+Delete by Type,按类型删除,界面,Maya,,0,90,v5-curated
+delete cache,删除缓存,界面,Maya,,0,60,v4.1-pro
+Delete Edge/Vertex,删除边/顶点,建模,Maya,,0,90,v5-curated
+Delete Faces,删除面,建模,Maya,,0,90,v5-curated
+Delete History,删除历史,建模,Maya,,0,90,v5-curated
+Delete Keys,删除关键帧,动画,Maya,,0,90,v5-curated
+Delete Preset,删除预设,界面,通用,,0,90,v5-curated
+Delete V-Ray Sky Nodes,删除 V-Ray 天空节点,灯光,V-Ray,,0,88,v5-plugin
+Delete V-Ray Sun Nodes,删除 V-Ray 太阳节点,灯光,V-Ray,,0,88,v5-plugin
+Delta Mush,Delta Mush 平滑变形器,绑定,Maya,,0,90,v5-curated
+Denoise,降噪,渲染,Maya,,0,90,v5-curated
+Denoiser,降噪器,渲染,Maya,,0,90,v5-curated
+Density Brush,密度笔刷,毛发,XGen,,0,90,v5-curated
+depth,深度,Maya 核心,Maya,,0,60,v4.1-pro
+Depth of Field,景深,相机,Maya,,0,90,v5-curated
+Description,描述,界面,通用,,0,90,v5-curated
+Deselect All,取消全选,界面,Maya,,0,90,v5-curated
+detailed,详细,通用界面,Maya,,0,40,v3.1-base
+Details,详细信息,界面,通用,,0,90,v5-curated
+developer guide,开发指南,动力学,Maya,,0,40,v3.1-base
+Difference,差集,建模,Maya,,0,90,v5-curated
+Diffuse,漫反射,材质,Maya,,0,90,v5-curated
+Diffuse Color,漫反射颜色,材质,Maya,,0,90,v5-curated
+diffuse direct,漫反射直接光,材质,Maya,,0,40,v3.1-base
+diffuse indirect,漫反射间接光,材质,Maya,,0,40,v3.1-base
+Diffuse Map,漫反射贴图,材质,Maya,,0,90,v5-curated
+Diffuse Roughness,漫反射粗糙度,材质,Maya,,0,90,v5-curated
+diffuse samples,漫反射采样,灯光渲染,Maya,,0,60,v4.1-pro
+Diffuse Weight,漫反射权重,材质,Maya,,0,90,v5-curated
+Directional Light,平行光,灯光,Maya,,0,90,v5-curated
+Directory,目录,界面,通用,,0,90,v5-curated
+Disable,禁用,界面,通用,,0,88,v5-plugin
+Disable All,全部禁用,界面,通用,,0,90,v5-curated
+Disable Module Terminals,禁用模块端子,流程,Maya,,0,88,v5-plugin
+Disable the Selection Rerouting Completely,完全禁用选择重路由,流程,Flow,,0,88,v5-plugin
+Disabled,已禁用,界面,通用,,0,88,v5-plugin
+Displacement,置换,渲染,Maya,,0,90,v5-curated
+Displacement Map,置换贴图,材质,Maya,,0,90,v5-curated
+display,显示,界面,Maya,,0,60,v4.1-pro
+Display Layer,显示层,界面,Maya,,0,90,v5-curated
+Display Layers,显示层,界面,Maya,,0,90,v5-curated
+display space,显示空间,界面,Maya,,0,40,v3.1-base
+Display Transform,显示变换,渲染,Maya,,0,90,v5-curated
+dock,停靠,Maya 核心,Maya,,0,60,v4.1-pro
+Documentation,文档,界面,通用,,0,90,v5-curated
+dope sheet,摄影表,动画,Maya,,0,110,v5-correction
+dot product,点积,Maya 核心,Maya,,0,60,v4.1-pro
+Draft Quality,草稿质量,渲染,Maya,,0,90,v5-curated
+drag,拖动,界面,Maya,通用界面动作；动力学属性 Drag 在 Maya 官方中文中常作『阻力』,0,110,v5-correction
+Driven Key,驱动关键帧,动画,Maya,,0,90,v5-curated
+Duplicate,复制副本,建模,Maya,,0,90,v5-curated
+Duplicate Face,复制面,建模,Maya,,0,90,v5-curated
+Duplicate Objects,复制对象,建模,Maya,,0,90,v5-curated
+Duplicate Special,特殊复制,建模,Maya,,0,90,v5-curated
+Dynamics,动力学,动力学,Maya,,0,90,v5-curated
+edge,边,建模,Maya,,0,60,v4.1-pro
+edge lock,边锁定,建模,Maya,,0,40,v3.1-base
+Edge Mode,边模式,建模,Maya,,0,90,v5-curated
+edges,边,建模,Maya,,0,60,v4.1-pro
+Edit,编辑,界面,通用,,0,90,v5-curated
+Edit Edge Flow,编辑边流,建模,Maya,,0,90,v5-curated
+edit scheme in editor,在编辑器中编辑方案,通用界面,Maya,,0,40,v3.1-base
+Emission,自发光,材质,Maya,,0,90,v5-curated
+Emission Color,自发光颜色,材质,Maya,,0,90,v5-curated
+Emission Strength,自发光强度,材质,Maya,,0,90,v5-curated
+Emission Weight,自发光权重,材质,Maya,,0,90,v5-curated
+Enable,启用,界面,通用,,0,88,v5-plugin
+Enable All,全部启用,界面,通用,,0,90,v5-curated
+Enable Module Terminals,启用模块端子,流程,Maya,,0,88,v5-plugin
+Enabled,已启用,界面,通用,,0,88,v5-plugin
+End Frame,结束帧,动画,Maya,,0,90,v5-curated
+End Time,结束时间,动画,Maya,,0,90,v5-curated
+energy comp mode,能量补偿模式,通用界面,Maya,,0,40,v3.1-base
+enum,枚举,Maya 核心,Maya,,0,60,v4.1-pro
+enum value,枚举值,Maya 核心,Maya,,0,60,v4.1-pro
+Error,错误,界面,通用,,0,90,v5-curated
+errors,错误,通用界面,Maya,,0,40,v3.1-base
+Euler Filter,欧拉滤镜,动画,Maya,,0,90,v5-curated
+even,均匀,通用界面,Maya,,0,40,v3.1-base
+expand,展开,Maya 核心,Maya,,0,60,v4.1-pro
+Export,导出,界面,通用,,0,90,v5-curated
+export all to .ass..,全部导出为 .ass..,界面,Maya,,0,40,v3.1-base
+Export All to .ass...,全部导出为 .ass...,流程,Arnold,,0,88,v5-plugin
+export all to alembic ..,全部导出为 Alembic..,界面,Maya,,0,40,v3.1-base
+export all to usd ..,全部导出为 USD..,界面,Maya,,0,40,v3.1-base
+Export Materials to MaterialX (Experimental),将材质导出为 MaterialX（实验性）,材质,V-Ray,,0,88,v5-plugin
+Export Materials to USD,将材质导出为 USD,流程,V-Ray,,0,88,v5-plugin
+Export Operator Graph,导出运算符图,材质,Arnold,,0,88,v5-plugin
+export patches...,导出面片...,界面,Maya,,0,40,v3.1-base
+Export Redshift Proxy,导出 Redshift 代理,流程,Redshift,,0,88,v5-plugin
+Export Selected Shaders,导出选定着色器,材质,Arnold,,0,88,v5-plugin
+export selection to .ass..,选定导出为 .ass..,界面,Maya,,0,40,v3.1-base
+Export Selection to .ass...,选定对象导出为 .ass...,流程,Arnold,,0,88,v5-plugin
+export selection to alembic ..,选定导出为 Alembic..,界面,Maya,,0,40,v3.1-base
+export selection to materialx,选定导出为 MaterialX,材质,Maya,,0,40,v3.1-base
+export selection to usd ..,选定导出为 USD..,界面,Maya,,0,40,v3.1-base
+Exposure,曝光,渲染,Maya,,0,90,v5-curated
+EXR,EXR,流程,通用,图像格式名,1,100,v5-protected
+exterior1 color,外层 1 颜色,材质,Maya,,0,40,v3.1-base
+exterior1 neutral,外层 1 中性,材质,Maya,,0,40,v3.1-base
+exterior2 color,外层 2 颜色,材质,Maya,,0,40,v3.1-base
+exterior2 neutral,外层 2 中性,材质,Maya,,0,40,v3.1-base
+Extract,提取,建模,Maya,,0,90,v5-curated
+Extract Faces,提取面,建模,Maya,,0,90,v5-curated
+Extrude,挤出,建模,Maya,,0,90,v5-curated
+Extrude Edge,挤出边,建模,Maya,,0,90,v5-curated
+Extrude Face,挤出面,建模,Maya,,0,90,v5-curated
+Extrude Vertex,挤出顶点,建模,Maya,,0,90,v5-curated
+face,面,建模,Maya,,0,60,v4.1-pro
+Face Mode,面模式,建模,Maya,,0,90,v5-curated
+Face Normal,面法线,建模,Maya,,0,90,v5-curated
+Face Normals,面法线,建模,Maya,,0,90,v5-curated
+faces,面,建模,Maya,,0,60,v4.1-pro
+facing ratio,朝向比,材质,Maya,,0,110,v5-correction
+Far Clip Plane,远裁剪平面,相机,Maya,,0,90,v5-curated
+FBX,FBX,流程,通用,格式名,1,100,v5-protected
+field,场,Maya 核心,Maya,,0,60,v4.1-pro
+Field of View,视野,相机,Maya,,0,90,v5-curated
+file,文件,界面,Maya,,0,40,v3.1-base
+File Name,文件名,界面,通用,,0,90,v5-curated
+File Path Editor,文件路径编辑器,界面,Maya,,0,90,v5-curated
+File Texture,文件纹理,材质,Maya,,0,90,v5-curated
+File Type,文件类型,界面,通用,,0,90,v5-curated
+Fill Hole,填充孔洞,建模,Maya,,0,90,v5-curated
+Fill Holes,填充孔洞,建模,Maya,,0,90,v5-curated
+film aperture,胶片孔径,Maya 核心,Maya,,0,60,v4.1-pro
+Film Gate,胶片门,相机,Maya,,0,90,v5-curated
+Filter,筛选,界面,通用,,0,90,v5-curated
+Final Gather,最终聚集,渲染,Maya,,0,90,v5-curated
+Finish,完成,界面,通用,,0,90,v5-curated
+FK,FK,绑定,Maya,正向运动学缩写,1,100,v5-protected
+FK / IK,FK / IK,绑定,Maya,运动学缩写,1,100,v5-protected
+Flare,扩张,绑定,Maya,,0,90,v5-curated
+Flat Tangent,平坦切线,动画,Maya,,0,90,v5-curated
+flip selected,翻转选定,界面,Maya,,0,40,v3.1-base
+Flip U,翻转 U,UV,Maya,,0,90,v5-curated
+Flip V,翻转 V,UV,Maya,,0,90,v5-curated
+floating window,浮动窗口,界面,Maya,,0,60,v4.1-pro
+flow,流动,通用界面,Maya,,0,40,v3.1-base
+Flow Render (Tech Preview),Flow 渲染（技术预览）,流程,Flow,,0,88,v5-plugin
+flush caches,清空缓存,通用界面,Maya,,0,40,v3.1-base
+Foam,泡沫,动力学,Maya,,0,90,v5-curated
+Focal Length,焦距,相机,Maya,,0,90,v5-curated
+Force Create Object Properties Node,强制创建对象属性节点,渲染,V-Ray,,0,88,v5-plugin
+Force Create VRayBakeOptions Properties Node,强制创建 VRayBakeOptions 属性节点,渲染,V-Ray,,0,88,v5-plugin
+Force Create VRayDisplacement Node,强制创建 VRayDisplacement 节点,渲染,V-Ray,,0,88,v5-plugin
+Force Create VRayFur Properties Node,强制创建 VRayFur 属性节点,毛发,V-Ray,,0,88,v5-plugin
+Force Create VRayLightMesh Properties Node,强制创建 VRayLightMesh 属性节点,灯光,V-Ray,,0,88,v5-plugin
+Force Create VRayNURBSTessellation Properties Node,强制创建 VRayNURBSTessellation 属性节点,渲染,V-Ray,,0,88,v5-plugin
+Force Create VRayRenderableCurve Properties Node,强制创建 VRayRenderableCurve 属性节点,渲染,V-Ray,,0,88,v5-plugin
+Forward Kinematics,正向运动学,绑定,Maya,,0,90,v5-curated
+fraction,小数部分,Maya 核心,Maya,,0,60,v4.1-pro
+Frame Buffer,帧缓存,渲染,Maya,,0,90,v5-curated
+Frame Rate,帧速率,动画,Maya,,0,90,v5-curated
+Freeze Brush,冻结笔刷,毛发,XGen,,0,90,v5-curated
+Freeze Transformations,冻结变换,建模,Maya,,0,90,v5-curated
+fresnel,菲涅尔,材质,Maya,统一使用『菲涅尔』，与常见 CG 教程一致,0,110,v5-correction
+From Maya Viewport,来自 Maya 视口,渲染,V-Ray,,0,88,v5-plugin
+From V-Ray Render,来自 V-Ray 渲染,渲染,V-Ray,,0,88,v5-plugin
+FX,FX,动力学,Maya,模块名,1,100,v5-protected
+Gamma,伽马,渲染,Maya,,0,90,v5-curated
+Gaussian Splat,高斯泼溅,渲染,Arnold,,0,88,v5-plugin
+Generate VDB LODs...,生成 VDB LOD...,流程,Flow,,0,88,v5-plugin
+Geometry,几何体,建模,Maya,,0,90,v5-curated
+ghosting,洋葱皮残影,动画,Maya,,0,110,v5-correction
+Global Illumination,全局照明,渲染,Maya,,0,90,v5-curated
+glTF,glTF,流程,通用,格式名,1,100,v5-protected
+Grab Brush,抓取笔刷,毛发,XGen,,0,90,v5-curated
+Graph Editor,曲线图编辑器,动画,Maya,,0,90,v5-curated
+Gravity,重力,动力学,Maya,,0,90,v5-curated
+Groom,毛发梳理,毛发,XGen,,0,90,v5-curated
+group,组,Maya 核心,Maya,,0,60,v4.1-pro
+group number,组编号,通用界面,Maya,,0,40,v3.1-base
+Guide,引导线,毛发,XGen,,0,90,v5-curated
+Guide Curves,引导曲线,毛发,XGen,,0,90,v5-curated
+Guides,引导线,毛发,XGen,,0,90,v5-curated
+hard edge,硬边,建模,Maya,,0,60,v4.1-pro
+Harden Edge,硬化边,建模,Maya,,0,90,v5-curated
+HDR,HDR,流程,通用,图像格式名,1,100,v5-protected
+HDRI,HDRI,灯光,通用,高动态范围图像缩写,1,100,v5-protected
+Height Map,高度图,材质,Maya,,0,90,v5-curated
+Help,帮助,界面,通用,,0,90,v5-curated
+Help Line,帮助行,界面,Maya,,0,90,v5-curated
+hiddeninoutliner,在大纲中隐藏,通用界面,Maya,,0,40,v3.1-base
+hide attribute,隐藏属性,界面,Maya,,0,60,v4.1-pro
+Hide Details,隐藏详细信息,界面,通用,,0,90,v5-curated
+Hide Selected,隐藏选定对象,界面,Maya,,0,90,v5-curated
+hierarchy,层级,Maya 核心,Maya,,0,60,v4.1-pro
+Hive,Hive,界面,Maya,工具集品牌名,1,100,v5-protected
+Holdout,保持遮罩（Holdout）,渲染,Maya,,0,90,v5-curated
+hotbox,热盒,界面,Maya,Maya Hotbox 中文常用名,0,110,v5-correction
+Hotkey Editor,热键编辑器,界面,Maya,,0,90,v5-curated
+HSV,HSV,通用,通用,色彩模型缩写,1,100,v5-protected
+Hue,色相,渲染,Maya,,0,90,v5-curated
+HumanIK,HumanIK 角色绑定系统,绑定,Maya,,0,90,v5-curated
+Hypershade,Hypershade 材质编辑器,材质,Maya,,0,90,v5-curated
+IES Light,IES 灯光,灯光,Maya,,0,90,v5-curated
+IES Profile,IES 配光文件,灯光,Maya,,0,90,v5-curated
+IK,IK,绑定,Maya,反向运动学缩写,1,100,v5-protected
+IK Handle,IK 控制柄,绑定,Maya,,0,90,v5-curated
+IK Handles,IK 控制柄,绑定,Maya,,0,90,v5-curated
+IK Solver,IK 解算器,绑定,Maya,,0,90,v5-curated
+IK Spline Handle,IK 样条控制柄,绑定,Maya,,0,90,v5-curated
+ikHandle,ikHandle,绑定,Maya,节点类型名,1,100,v5-protected
+illuminance,照度,Maya 核心,Maya,,0,60,v4.1-pro
+Image Plane,图像平面,相机,Maya,,0,90,v5-curated
+Import,导入,界面,通用,,0,90,v5-curated
+Import Arnold Shaders,导入 Arnold 着色器,材质,Arnold,,0,88,v5-plugin
+Import Operator Graph,导入运算符图,材质,Arnold,,0,88,v5-plugin
+Import V-Ray Material From File,从文件导入 V-Ray 材质,材质,V-Ray,,0,88,v5-plugin
+Import V-Ray Proxy,导入 V-Ray 代理,流程,V-Ray,,0,88,v5-plugin
+In Tangent,入切线,动画,Maya,,0,90,v5-curated
+Index of Refraction,折射率,材质,Maya,,0,90,v5-curated
+inflate,膨胀,通用界面,Maya,,0,40,v3.1-base
+Influence,影响对象,绑定,Maya,,0,90,v5-curated
+Influences,影响对象,绑定,Maya,,0,90,v5-curated
+Info,信息,界面,通用,,0,90,v5-curated
+Information,信息,界面,通用,,0,90,v5-curated
+Initiate a Live-Link to Chaos Vantage,启动到 Chaos Vantage 的实时链接,流程,Chaos,,0,88,v5-plugin
+Input,输入,通用,Maya,,0,90,v5-curated
+Input Color Space,输入色彩空间,渲染,Maya,,0,90,v5-curated
+insert,插入,通用界面,Maya,,0,40,v3.1-base
+insert by length,按长度插入,通用界面,Maya,,0,40,v3.1-base
+insert by number,按数量插入,通用界面,Maya,,0,40,v3.1-base
+Insert Edge Loop,插入边循环,建模,Maya,,0,90,v5-curated
+instance,实例,Maya 核心,Maya,,0,60,v4.1-pro
+instancer,实例化器,Maya 核心,Maya,,0,60,v4.1-pro
+Intensity,强度,灯光,Maya,,0,90,v5-curated
+Interactive Groom,交互式梳理,毛发,XGen,,0,90,v5-curated
+Interactive Groom Editor,交互式梳理编辑器,毛发,XGen,,0,90,v5-curated
+interactive split tool,交互式分割工具,界面,Maya,,0,60,v4.1-pro
+interior1 color,内层 1 颜色,材质,Maya,,0,40,v3.1-base
+interior1 neutral,内层 1 中性,材质,Maya,,0,40,v3.1-base
+interior2 color,内层 2 颜色,材质,Maya,,0,40,v3.1-base
+interior2 neutral,内层 2 中性,材质,Maya,,0,40,v3.1-base
+Intersection,交集,建模,Maya,,0,90,v5-curated
+Inverse Kinematics,反向运动学,绑定,Maya,,0,90,v5-curated
+Invert Selection,反选,界面,Maya,,0,90,v5-curated
+IOR,折射率,材质,Maya,行业缩写 IOR,0,90,v5-curated
+IPR,IPR,渲染,Maya,交互式渲染缩写,1,100,v5-protected
+Isolate Select,隔离选择,界面,Maya,,0,90,v5-curated
+Isolate Selected/Debug Shading,隔离选定对象/调试着色,渲染,V-Ray,,0,88,v5-plugin
+Joint,关节,绑定,Maya,,0,90,v5-curated
+Joints,关节,绑定,Maya,,0,90,v5-curated
+JPEG,JPEG,流程,通用,图像格式名,1,100,v5-protected
+keep curve,保持曲线,建模,Maya,,0,40,v3.1-base
+keep length,保持长度,通用界面,Maya,,0,40,v3.1-base
+Key,关键帧,动画,Maya,动画语境；作为快捷键/键值语境时不译,0,90,v5-curated
+keyable,可设置关键帧,动画,Maya,,0,110,v5-correction
+Keyframe,关键帧,动画,Maya,,0,90,v5-curated
+Keyframes,关键帧,动画,Maya,,0,90,v5-curated
+Keying,设置关键帧,动画,Maya,,0,90,v5-curated
+Lambert,Lambert,材质,Maya,材质类型名,1,100,v5-protected
+Lamina Faces,重叠面,建模,Maya,,0,90,v5-curated
+Lattice,晶格,绑定,Maya,,0,90,v5-curated
+Layer Editor,层编辑器,界面,Maya,,0,90,v5-curated
+Layer Mask,图层遮罩,渲染,Maya,,0,90,v5-curated
+layout,布局,Maya 核心,Maya,,0,60,v4.1-pro
+Learn More,了解更多,界面,通用,,0,90,v5-curated
+learning scenes,学习场景,通用界面,Maya,,0,40,v3.1-base
+length,长度,通用界面,Maya,,0,40,v3.1-base
+Length Brush,长度笔刷,毛发,XGen,,0,90,v5-curated
+license manager,许可证管理,通用界面,Maya,,0,40,v3.1-base
+licensing,许可,通用界面,Maya,,0,40,v3.1-base
+licensing help,许可帮助,通用界面,Maya,,0,40,v3.1-base
+light,灯光,灯光渲染,Maya,,0,60,v4.1-pro
+Light Decay,灯光衰减,灯光,Maya,,0,90,v5-curated
+Light Editor,灯光编辑器,灯光,Maya,,0,90,v5-curated
+Light Intensity,灯光强度,灯光,Maya,,0,90,v5-curated
+Light Linking,灯光链接,灯光,Maya,,0,90,v5-curated
+Light Lister,灯光列表,灯光,Maya,,0,90,v5-curated
+Light Manager,灯光管理器,灯光,Maya,,0,90,v5-curated
+light portal,灯光门户,灯光,Maya,,0,110,v5-correction
+Light Utilities,灯光工具,灯光,V-Ray,,0,88,v5-plugin
+lighting,灯光,灯光渲染,Maya,,0,60,v4.1-pro
+lights,灯光,灯光渲染,Maya,,0,40,v3.1-base
+Linear Tangent,线性切线,动画,Maya,,0,90,v5-curated
+Liquid,液体,动力学,Maya,,0,90,v5-curated
+live surface,实时曲面,建模,Maya,,0,60,v4.1-pro
+Live-Link to Chaos Vantage,到 Chaos Vantage 的实时链接,流程,Chaos,,0,88,v5-plugin
+Live-Link to Chaos Vantage in Maya Viewport,Maya 视口中的 Chaos Vantage 实时链接,流程,Chaos,,0,88,v5-plugin
+Load,加载,界面,通用,,0,90,v5-curated
+Load Preset,加载预设,界面,通用,,0,90,v5-curated
+local space,局部空间,Maya 核心,Maya,,0,60,v4.1-pro
+lock attribute,锁定属性,Maya 核心,Maya,,0,60,v4.1-pro
+Lock Attributes,锁定属性,界面,Maya,,0,90,v5-curated
+Lock Normals,锁定法线,建模,Maya,,0,90,v5-curated
+Loft,放样,建模,Maya,,0,90,v5-curated
+log,日志,通用界面,Maya,,0,40,v3.1-base
+Log (sRGB),Log (sRGB),渲染,通用,OCIO 视图变换名,1,100,v5-protected
+loop,循环,通用界面,Maya,,0,40,v3.1-base
+Luminance,亮度,渲染,Maya,,0,90,v5-curated
+mailing lists,邮件列表,通用界面,Maya,,0,40,v3.1-base
+maintain max influences,保持最大影响对象数,绑定,Maya,,0,60,v4.1-pro
+make live,设为实时对象,Maya 核心,Maya,,0,60,v4.1-pro
+Manage Chaos Licensing,管理 Chaos 许可,界面,Chaos,,0,88,v5-plugin
+Mandelbrot 3D,Mandelbrot 3D,材质,Maya,纹理类型名,1,100,v5-protected
+Manual,手动,界面,通用,,0,90,v5-curated
+marking menu,标记菜单,界面,Maya,,0,60,v4.1-pro
+MASH,MASH,动画,Maya,产品名,1,100,v5-protected
+Mask,遮罩,渲染,Maya,Maya 渲染/图层遮罩；合成软件中也常称『蒙版』,0,90,v5-curated
+Masks,遮罩,渲染,Maya,,0,90,v5-curated
+master bin,主容器,通用界面,Maya,,0,40,v3.1-base
+Material,材质,材质,Maya,,0,90,v5-curated
+Materials,材质,材质,Maya,,0,90,v5-curated
+MaterialX,MaterialX,材质,通用,开放标准名,1,100,v5-protected
+MaterialX Stack,MaterialX 堆栈,材质,Maya,,0,88,v5-plugin
+matrix,矩阵,Maya 核心,Maya,,0,60,v4.1-pro
+Matte,遮罩（Matte）,渲染,Maya,,0,90,v5-curated
+Max Influences,最大影响对象数,绑定,Maya,,0,90,v5-curated
+maximum,最大值,Maya 核心,Maya,,0,60,v4.1-pro
+Maya,Maya,通用,Maya,产品名,1,100,v5-protected
+MEL,MEL,界面,Maya,语言名,1,100,v5-protected
+memberwireframecolor,成员线框颜色,动画,Maya,,0,40,v3.1-base
+memory statistics,内存统计,通用界面,Maya,,0,40,v3.1-base
+memory statistics...,内存统计...,通用界面,Maya,,0,40,v3.1-base
+merge,合并,Maya 核心,Maya,,0,60,v4.1-pro
+Merge Edges,合并边,建模,Maya,,0,90,v5-curated
+Merge Faces,合并面,建模,Maya,,0,90,v5-curated
+Merge Vertices,合并顶点,建模,Maya,,0,90,v5-curated
+Mesh,多边形网格,建模,Maya,网格建模语境；单独出现时也可泛指网格,0,90,v5-curated
+Mesh Display,网格显示,建模,Maya,,0,90,v5-curated
+Mesh Light,网格灯光,灯光,Maya,,0,90,v5-curated
+Mesh Smooth,网格平滑,建模,Maya,,0,90,v5-curated
+Mesh Tools,网格工具,建模,Maya,,0,90,v5-curated
+Metallic,金属度,材质,Maya,,0,90,v5-curated
+Metalness,金属度,材质,Maya,,0,90,v5-curated
+Metalness Map,金属度贴图,材质,Maya,,0,90,v5-curated
+mid,中间,通用界面,Maya,,0,40,v3.1-base
+Migrate Legacy Scenes,迁移旧版场景,流程,Chaos,,0,88,v5-plugin
+minimum,最小值,Maya 核心,Maya,,0,60,v4.1-pro
+Mirror,镜像,建模,Maya,,0,90,v5-curated
+Mirror Cut,镜像切割,建模,Maya,,0,90,v5-curated
+Mirror Geometry,镜像几何体,建模,Maya,,0,90,v5-curated
+Mirror Guides,镜像引导线,毛发,XGen,,0,90,v5-curated
+mirror guides x-axis,镜像引导线 X 轴,动力学,XGen,,0,40,v3.1-base
+Mirror Weights,镜像权重,绑定,Maya,,0,90,v5-curated
+modeling,建模,Maya 核心,Maya,,0,60,v4.1-pro
+Modeling Toolkit,建模工具包,建模,Maya,,0,90,v5-curated
+Modify Pivot,编辑枢轴,建模,Maya,,0,90,v5-curated
+Module Terminals,模块端子,流程,Maya,,0,88,v5-plugin
+Motion Blur,运动模糊,渲染,Maya,,0,90,v5-curated
+Motion Path,运动路径,动画,Maya,,0,90,v5-curated
+Motion Trail,运动轨迹,动画,Maya,,0,90,v5-curated
+move and sew,移动并缝合,Maya 核心,Maya,,0,60,v4.1-pro
+Move and Sew UV Edges,移动并缝合 UV 边,UV,Maya,,0,90,v5-curated
+Multi-Component,多组件,建模,Maya,,0,90,v5-curated
+Multi-Cut,多重切割,建模,Maya,,0,90,v5-curated
+multiply divide,乘除,Maya 核心,Maya,,0,60,v4.1-pro
+mute,静音,Maya 核心,Maya,,0,60,v4.1-pro
+Name,名称,界面,通用,,0,90,v5-curated
+namespace,命名空间,Maya 核心,Maya,,0,60,v4.1-pro
+nCache,nCache,动力学,Maya,节点类型名,1,100,v5-protected
+nCloth,nCloth,动力学,Maya,节点类型名,1,100,v5-protected
+nConstraint,nConstraint,动力学,Maya,节点类型名,1,100,v5-protected
+Near Clip Plane,近裁剪平面,相机,Maya,,0,90,v5-curated
+Never,从不,界面,通用,,0,90,v5-curated
+new grouping scheme,新建分组方案,通用界面,Maya,,0,40,v3.1-base
+New Scene,新建场景,界面,Maya,,0,90,v5-curated
+Next,下一步,界面,通用,,0,90,v5-curated
+nHair,nHair,动力学,Maya,节点类型名,1,100,v5-protected
+Node,节点,通用,Maya,,0,90,v5-curated
+Node Editor,节点编辑器,界面,Maya,,0,90,v5-curated
+node type,节点类型,Maya 核心,Maya,,0,60,v4.1-pro
+Nodes,节点,通用,Maya,,0,90,v5-curated
+nodestate,节点状态,通用界面,Maya,,0,40,v3.1-base
+Noise Brush,噪波笔刷,毛发,XGen,,0,90,v5-curated
+Noise Threshold,噪波阈值,渲染,Maya,,0,90,v5-curated
+Non-manifold Geometry,非流形几何体,建模,Maya,,0,90,v5-curated
+Nonlinear Deformer,非线性变形器,绑定,Maya,,0,90,v5-curated
+Nonmanifold Geometry,非流形几何体,建模,Maya,,0,90,v5-curated
+Normal Map,法线贴图,材质,Maya,,0,90,v5-curated
+Normalize,归一化,UV,Maya,,0,90,v5-curated
+Normalize UVs,归一化 UV,UV,Maya,,0,90,v5-curated
+Normalize Weights,归一化权重,绑定,Maya,,0,90,v5-curated
+normals,法线,建模,Maya,,0,60,v4.1-pro
+Notes,注释,界面,通用,,0,90,v5-curated
+Notifications,通知,界面,通用,,0,90,v5-curated
+nParticle,nParticle,动力学,Maya,节点类型名,1,100,v5-protected
+nParticles,nParticles,动力学,Maya,节点类型名,1,100,v5-protected
+nRigid,nRigid,动力学,Maya,节点类型名,1,100,v5-protected
+Nucleus,Nucleus,动力学,Maya,解算器节点名,1,100,v5-protected
+Nucleus Solver,Nucleus 解算器,动力学,Maya,,0,90,v5-curated
+NURBS,NURBS,建模,Maya,曲线/曲面数学表示,1,100,v5-protected
+NURBS Curve,NURBS 曲线,建模,Maya,,0,90,v5-curated
+NURBS Surface,NURBS 曲面,建模,Maya,,0,90,v5-curated
+NVIDIA,NVIDIA,渲染,通用,品牌名,1,100,v5-protected
+Object Mode,对象模式,建模,Maya,,0,90,v5-curated
+object properties,对象属性,通用界面,Maya,,0,40,v3.1-base
+object space,对象空间,Maya 核心,Maya,,0,60,v4.1-pro
+OCIO,OCIO,渲染,通用,标准缩写,1,100,v5-protected
+off,关闭,通用界面,Maya,,0,40,v3.1-base
+Offset Edge Loop,偏移边循环,建模,Maya,,0,90,v5-curated
+OK,确定,界面,通用,,0,90,v5-curated
+On Tool Active,工具激活时,界面,通用,,0,88,v5-plugin
+Onion Skin,洋葱皮显示,动画,Maya,,0,90,v5-curated
+Opacity,不透明度,材质,Maya,,0,90,v5-curated
+opacity color,不透明度颜色,材质,Maya,,0,40,v3.1-base
+Opacity Cutout,不透明度镂空,材质,V-Ray,,0,88,v5-plugin
+Opacity Map,不透明度贴图,材质,Maya,,0,90,v5-curated
+Open,打开,界面,通用,,0,90,v5-curated
+Open Arnold RenderView,打开 Arnold 渲染视图,渲染,Arnold,,0,88,v5-plugin
+open description editor,打开描述编辑器,界面,Maya,,0,40,v3.1-base
+Open Folder,打开文件夹,界面,通用,,0,90,v5-curated
+Open Job Monitor,打开作业监视器,流程,Flow,,0,88,v5-plugin
+open log,打开日志,界面,Maya,,0,40,v3.1-base
+open log file,打开日志文件,界面,Maya,,0,40,v3.1-base
+open log folder,打开日志文件夹,界面,Maya,,0,40,v3.1-base
+Open RenderView Logs,打开渲染视图日志,渲染,Arnold,,0,88,v5-plugin
+Open Scene,打开场景,界面,Maya,,0,90,v5-curated
+Open the Arnold RenderView Log Window,打开 Arnold 渲染视图日志窗口,渲染,Arnold,,0,88,v5-plugin
+Open the Arnold RenderView Window,打开 Arnold 渲染视图窗口,渲染,Arnold,,0,88,v5-plugin
+Open the Arnold TX Manager,打开 Arnold TX 管理器,材质,Arnold,,0,88,v5-plugin
+Open the Monitor Viewer for Flow Render Jobs,打开 Flow 渲染作业监视器,流程,Flow,,0,88,v5-plugin
+OpenColorIO,OpenColorIO,渲染,通用,开放标准名,1,100,v5-protected
+OpenPBR Surface,OpenPBR Surface 材质,材质,Arnold,OpenPBR 规范名，保留原名,0,88,v5-plugin
+OpenVDB,OpenVDB,渲染,通用,开放标准名,1,100,v5-protected
+operators,运算符,通用界面,Maya,,0,40,v3.1-base
+Optimize,优化,UV,Maya,,0,90,v5-curated
+Optimize Modules,优化模块,流程,Maya,,0,88,v5-plugin
+option box,选项框,Maya 核心,Maya,,0,60,v4.1-pro
+Options,选项,界面,通用,,0,90,v5-curated
+OptiX,OptiX,渲染,通用,技术名,1,100,v5-protected
+Orient Constraint,方向约束,绑定,Maya,,0,90,v5-curated
+Orient Joint,定向关节,绑定,Maya,,0,90,v5-curated
+Orient Shell,定向 UV 壳,UV,Maya,,0,90,v5-curated
+Orthographic,正交,相机,Maya,,0,90,v5-curated
+Oscillate,往复循环,动画,Maya,,0,90,v5-curated
+out color,输出颜色,通用界面,Maya,,0,40,v3.1-base
+Out Tangent,出切线,动画,Maya,,0,90,v5-curated
+Outliner,大纲视图,界面,Maya,,0,90,v5-curated
+Output,输出,通用,Maya,,0,90,v5-curated
+overall affects emission,全局影响自发光,材质,Maya,,0,40,v3.1-base
+overall color,全局颜色,通用界面,Maya,,0,40,v3.1-base
+overall weight,全局权重,通用界面,Maya,,0,40,v3.1-base
+Paint Skin Weights,绘制蒙皮权重,绑定,Maya,,0,90,v5-curated
+Paint Weights,绘制权重,绑定,Maya,,0,90,v5-curated
+Panel,面板,界面,Maya,,0,90,v5-curated
+Panels,面板,界面,Maya,,0,90,v5-curated
+parent,父级,Maya 核心,Maya,,0,60,v4.1-pro
+Parent Constraint,父级约束,绑定,Maya,,0,90,v5-curated
+parent inverse matrix,父级逆矩阵,Maya 核心,Maya,,0,60,v4.1-pro
+part brush,分片笔刷,动力学,XGen,,0,40,v3.1-base
+particle,粒子,Maya 核心,Maya,,0,60,v4.1-pro
+particles,粒子,Maya 核心,Maya,,0,60,v4.1-pro
+Paste,粘贴,界面,通用,,0,90,v5-curated
+Perspective,透视,相机,Maya,,0,90,v5-curated
+Phong,Phong,材质,Maya,材质类型名,1,100,v5-protected
+Phong E,Phong E,材质,Maya,材质类型名,1,100,v5-protected
+photometric light,光度学灯光,灯光,Maya,Photometric Light = 光度学灯光，不是『测量光』,0,110,v5-correction
+physical sky,物理天空,通用界面,Maya,,0,40,v3.1-base
+pivot,枢轴,建模,Maya,,0,60,v4.1-pro
+pivot snap type,枢轴吸附类型,建模,Maya,,0,40,v3.1-base
+Place 2D Texture,二维纹理放置,材质,Maya,,0,90,v5-curated
+Place 3D Texture,三维纹理放置,材质,Maya,,0,90,v5-curated
+place brush,放置笔刷,动力学,XGen,,0,40,v3.1-base
+place2dtexture,二维纹理放置节点,材质,Maya,,0,60,v4.1-pro
+Planar,平面化,建模,Maya,,0,90,v5-curated
+Planar Mapping,平面映射,UV,Maya,,0,90,v5-curated
+play every frame,逐帧播放,动画,Maya,,0,60,v4.1-pro
+Playback Controls,播放控制,动画,Maya,,0,90,v5-curated
+Playback Range,播放范围,动画,Maya,,0,90,v5-curated
+Playback Speed,播放速度,动画,Maya,,0,90,v5-curated
+Playblast,拍屏预览,动画,Maya,Maya 中 Playblast 的通用中文叫法,0,90,v5-curated
+plug,插头,Maya 核心,Maya,,0,60,v4.1-pro
+Plug-in Manager,插件管理器,界面,Maya,,0,90,v5-curated
+Plugin Manager,插件管理器,界面,Maya,,0,90,v5-curated
+plus minus average,加减平均,Maya 核心,Maya,,0,60,v4.1-pro
+PNG,PNG,流程,通用,图像格式名,1,100,v5-protected
+point,点,通用界面,Maya,,0,40,v3.1-base
+Point Constraint,点约束,绑定,Maya,,0,90,v5-curated
+Point Light,点光源,灯光,Maya,,0,90,v5-curated
+Poke Face,刺破面,建模,Maya,,0,90,v5-curated
+Pole Vector,极向量,绑定,Maya,,0,90,v5-curated
+Pole Vector Constraint,极向量约束,绑定,Maya,,0,90,v5-curated
+Polygon,多边形,建模,Maya,,0,90,v5-curated
+Polygon Cone,多边形圆锥体,建模,Maya,,0,90,v5-curated
+Polygon Cube,多边形立方体,建模,Maya,,0,90,v5-curated
+Polygon Cylinder,多边形圆柱体,建模,Maya,,0,90,v5-curated
+Polygon Disc,多边形圆盘,建模,Maya,,0,90,v5-curated
+Polygon Gear,多边形齿轮,建模,Maya,,0,90,v5-curated
+Polygon Helix,多边形螺旋体,建模,Maya,,0,90,v5-curated
+Polygon Pipe,多边形管状体,建模,Maya,,0,90,v5-curated
+Polygon Plane,多边形平面,建模,Maya,,0,90,v5-curated
+Polygon Platonic Solid,多边形柏拉图多面体,建模,Maya,,0,90,v5-curated
+Polygon Prism,多边形棱柱,建模,Maya,,0,90,v5-curated
+Polygon Pyramid,多边形棱锥,建模,Maya,,0,90,v5-curated
+Polygon Soccer Ball,多边形足球体,建模,Maya,,0,90,v5-curated
+Polygon Sphere,多边形球体,建模,Maya,,0,90,v5-curated
+Polygon Torus,多边形圆环,建模,Maya,,0,90,v5-curated
+Polygon Type,多边形类型,建模,Maya,,0,90,v5-curated
+Polygons,Polygons,建模,Maya,工具架/模块名，保留英文时无需翻译,1,100,v5-protected
+Portal Light,门户灯光,灯光,Maya,,0,90,v5-curated
+Portals Can Optimize Skydomes Interior Lighting,门户光可优化天空穹顶光的室内照明,灯光,Arnold,,0,88,v5-plugin
+Post Infinity,后无限循环,动画,Maya,,0,90,v5-curated
+Pre Infinity,前无限循环,动画,Maya,,0,90,v5-curated
+pre-populate gpu cache,预填充 GPU 缓存,通用界面,Maya,,0,40,v3.1-base
+Preferences,首选项,界面,Maya,,0,90,v5-curated
+Preset,预设,通用,Maya,,0,90,v5-curated
+Presets,预设,通用,Maya,,0,90,v5-curated
+Preview,预览,界面,通用,,0,90,v5-curated
+Production Quality,产品级质量,渲染,Maya,,0,90,v5-curated
+Progress,进度,界面,通用,,0,90,v5-curated
+Project Window,项目窗口,界面,Maya,,0,90,v5-curated
+Properties,属性,界面,Maya,,0,90,v5-curated
+proxy,代理,通用界面,Maya,,0,40,v3.1-base
+Prune Weights,清理权重,绑定,Maya,,0,90,v5-curated
+PSD,PSD,流程,通用,图像格式名,1,100,v5-protected
+purchase subscription,购买订阅,通用界面,Maya,,0,40,v3.1-base
+PySide6,PySide6,界面,Maya,Qt 绑定名,1,100,v5-protected
+Python,Python,界面,通用,编程语言名,1,100,v5-protected
+Qt,Qt,界面,通用,框架名,1,100,v5-protected
+Quad Draw,四边形绘制,建模,Maya,,0,90,v5-curated
+quad lights,四边形灯光,灯光渲染,Maya,,0,40,v3.1-base
+Quadrangulate,四边形化,建模,Maya,,0,90,v5-curated
+Quick Access,快速访问,界面,通用,,0,88,v5-plugin
+Quick Settings,快速设置,渲染,Maya,,0,90,v5-curated
+quick tools,快捷工具,界面,Maya,,0,40,v3.1-base
+Range Slider,范围滑块,动画,Maya,,0,90,v5-curated
+Raw (sRGB),Raw (sRGB),渲染,通用,OCIO 视图变换名,1,100,v5-protected
+Ray Depth,光线深度,渲染,Maya,,0,90,v5-curated
+Ray Tracing,光线追踪,渲染,Maya,,0,90,v5-curated
+real-time,实时,Maya 核心,Maya,,0,60,v4.1-pro
+recalculate,重新计算,Maya 核心,Maya,,0,60,v4.1-pro
+Receive Shadows,接收阴影,灯光,Maya,,0,90,v5-curated
+Recent Files,最近使用的文件,界面,Maya,,0,90,v5-curated
+Redo,重做,界面,Maya,,0,90,v5-curated
+Redshift,Redshift,渲染,Redshift,产品名,1,100,v5-protected
+Redshift Ambient Occlusion,Redshift 环境光遮蔽,材质,Redshift,,0,88,v5-plugin
+redshift arch material,Redshift 建筑材质,材质,Redshift,,0,110,v5-correction
+redshift architectural,Redshift 建筑材质,通用界面,Redshift,,0,40,v3.1-base
+redshift attribute lookup,Redshift 属性查找,通用界面,Redshift,,0,40,v3.1-base
+Redshift Bake Set,Redshift 烘焙集,渲染,Redshift,,0,88,v5-plugin
+Redshift Bokeh,Redshift 散景,渲染,Redshift,,0,88,v5-plugin
+redshift brick,Redshift 砖墙纹理,材质,Redshift,,0,110,v5-correction
+redshift bump blender,Redshift 凹凸混合器,材质,Redshift,,0,110,v5-correction
+redshift bump map,Redshift 凹凸贴图,材质,Redshift,,0,110,v5-correction
+redshift camera map,Redshift 摄影机贴图,材质,Redshift,,0,110,v5-correction
+Redshift Car Paint,Redshift 车漆材质,材质,Redshift,,0,88,v5-plugin
+redshift color correction,Redshift 颜色校正,材质,Redshift,,0,110,v5-correction
+redshift color layer,Redshift 颜色图层,材质,Redshift,,0,110,v5-correction
+Redshift Curvature,Redshift 曲率,材质,Redshift,,0,88,v5-plugin
+Redshift Curve Set,Redshift 曲线集,渲染,Redshift,,0,88,v5-plugin
+redshift displacement,Redshift 置换,渲染,Redshift,,0,110,v5-correction
+redshift displacement blender,Redshift 置换混合器,材质,Redshift,,0,110,v5-correction
+redshift dome light,Redshift 穹顶灯光,灯光,Redshift,,0,110,v5-correction
+Redshift Environment,Redshift 环境,材质,Redshift,,0,88,v5-plugin
+redshift flakes,Redshift 金属片,通用界面,Redshift,,0,40,v3.1-base
+redshift fresnel,Redshift 菲涅尔,材质,Redshift,,0,110,v5-correction
+Redshift Hair,Redshift 毛发,材质,Redshift,,0,88,v5-plugin
+redshift hair position,Redshift 毛发位置,材质,Redshift,,0,110,v5-correction
+redshift hair random color,Redshift 毛发随机颜色,材质,Redshift,,0,110,v5-correction
+redshift ies light,Redshift IES 灯光,灯光,Redshift,,0,110,v5-correction
+redshift ieslight,Redshift IES 灯光,灯光,Redshift,,0,110,v5-correction
+redshift incandescent,Redshift 白炽材质,材质,Redshift,,0,110,v5-correction
+Redshift IOR to Metal Tints,Redshift IOR 转金属色调,材质,Redshift,,0,88,v5-plugin
+redshift iorto metal tints,Redshift IOR 转金属色调,材质,Redshift,,0,110,v5-correction
+redshift jitter,Redshift 抖动,材质,Redshift,,0,110,v5-correction
+Redshift Lens,Redshift 镜头,渲染,Redshift,,0,88,v5-plugin
+redshift lens distortion,Redshift 镜头畸变,渲染,Redshift,,0,110,v5-correction
+redshift light,Redshift 灯光,灯光,Redshift,,0,110,v5-correction
+redshift light filter,Redshift 灯光滤镜,灯光,Redshift,,0,110,v5-correction
+redshift light gobo,Redshift 灯光图案遮光片,灯光,Redshift,,0,110,v5-correction
+redshift mat cap,Redshift MatCap 材质捕捉,材质,Redshift,MatCap = Material Capture，不是普通『捕获』,0,110,v5-correction
+Redshift MatCap,Redshift MatCap 材质捕捉,材质,Redshift,MatCap = Material Capture,0,88,v5-plugin
+Redshift Material,Redshift 材质,材质,Redshift,,0,88,v5-plugin
+redshift material blender,Redshift 材质混合器,材质,Redshift,,0,110,v5-correction
+redshift matte shadow catcher,Redshift 遮罩阴影捕获,灯光渲染,Redshift,,0,40,v3.1-base
+redshift maxon noise,Redshift Maxon 噪波,材质,Redshift,,0,110,v5-correction
+Redshift Mesh,Redshift 网格,材质,Redshift,,0,88,v5-plugin
+Redshift Noise,Redshift 噪波,材质,Redshift,,0,88,v5-plugin
+redshift normal map,Redshift 法线贴图,材质,Redshift,,0,110,v5-correction
+Redshift Object ID,Redshift 对象 ID,渲染,Redshift,,0,88,v5-plugin
+Redshift OSL Shader,Redshift OSL 着色器,材质,Redshift,,0,88,v5-plugin
+redshift oslshader,Redshift OSL 着色器,材质,Redshift,,0,110,v5-correction
+redshift pavement,Redshift 路面纹理,材质,Redshift,,0,110,v5-correction
+redshift physical light,Redshift 物理灯光,灯光,Redshift,,0,110,v5-correction
+redshift physical sky,Redshift 物理天空,灯光,Redshift,,0,110,v5-correction
+redshift physical sun,Redshift 物理太阳,灯光,Redshift,,0,110,v5-correction
+redshift portal light,Redshift 门户灯光,灯光,Redshift,,0,110,v5-correction
+redshift post effects,Redshift 后期效果,渲染,Redshift,,0,110,v5-correction
+redshift principled hair,Redshift Principled Hair 毛发材质,材质,Redshift,,0,110,v5-correction
+Redshift Proxy,Redshift 代理,流程,Redshift,,0,88,v5-plugin
+redshift ray switch,Redshift 光线切换,材质,Redshift,,0,110,v5-correction
+Redshift Render Settings,Redshift 渲染设置,渲染,Redshift,,0,88,v5-plugin
+Redshift Render View,Redshift 渲染视图,渲染,Redshift,,0,88,v5-plugin
+redshift round corners,Redshift 圆角,材质,Redshift,,0,110,v5-correction
+redshift scalar to aov,Redshift 标量写入 AOV,渲染,Redshift,,0,110,v5-correction
+redshift shader environment,Redshift 环境着色器,材质,Redshift,,0,110,v5-correction
+redshift shader lens,Redshift 镜头着色器,材质,Redshift,,0,110,v5-correction
+redshift shader surface,Redshift 曲面着色器,材质,Redshift,,0,110,v5-correction
+redshift shader switch,Redshift 着色器切换,材质,Redshift,,0,110,v5-correction
+redshift shader utility,Redshift 工具着色器,材质,Redshift,,0,110,v5-correction
+redshift shader volume,Redshift 体积着色器,材质,Redshift,,0,110,v5-correction
+redshift shader volume atmosphere,Redshift 体积大气着色器,材质,Redshift,,0,110,v5-correction
+redshift shave,Redshift Shave 毛发,材质,Redshift,Shave 为毛发插件/着色器名称，保留原名,0,110,v5-correction
+Redshift Skin,Redshift 皮肤材质,材质,Redshift,,0,88,v5-plugin
+redshift sprite,Redshift 精灵粒子,材质,Redshift,,0,110,v5-correction
+redshift sss,Redshift 次表面散射,材质,Redshift,,0,110,v5-correction
+Redshift Standard Hair,Redshift 标准毛发材质,材质,Redshift,,0,88,v5-plugin
+redshift standard material,Redshift 标准材质,材质,Redshift,,0,110,v5-correction
+Redshift State,Redshift 状态,材质,Redshift,,0,88,v5-plugin
+redshift store color to aov,Redshift 存储颜色到 AOV,渲染,Redshift,,0,110,v5-correction
+redshift store integer to aov,Redshift 存储整数到 AOV,渲染,Redshift,,0,110,v5-correction
+redshift store scalar to aov,Redshift 存储标量到 AOV,渲染,Redshift,,0,110,v5-correction
+redshift sub surface scatter,Redshift 次表面散射,建模,Redshift,,0,40,v3.1-base
+redshift tiles,Redshift 瓷砖纹理,材质,Redshift,,0,110,v5-correction
+redshift trace set,Redshift 追踪集,渲染,Redshift,,0,110,v5-correction
+redshift tri planar,Redshift 三平面映射,材质,Redshift,,0,110,v5-correction
+Redshift TriPlanar,Redshift 三平面映射,材质,Redshift,,0,88,v5-plugin
+redshift user data color,Redshift 用户数据颜色,材质,Redshift,,0,110,v5-correction
+redshift user data integer,Redshift 用户数据整数,材质,Redshift,,0,110,v5-correction
+redshift user data scalar,Redshift 用户数据标量,材质,Redshift,,0,110,v5-correction
+redshift user data vector,Redshift 用户数据向量,材质,Redshift,,0,110,v5-correction
+redshift uvprojection,Redshift UV 投影,材质,Redshift,,0,110,v5-correction
+redshift vertex color,Redshift 顶点颜色,材质,Redshift,,0,110,v5-correction
+Redshift Volume,Redshift 体积,材质,Redshift,,0,88,v5-plugin
+redshift volume scattering,Redshift 体积散射,材质,Redshift,,0,110,v5-correction
+redshift volume shape,Redshift 体积形状,渲染,Redshift,,0,110,v5-correction
+redshift volume shape w/ material,创建带材质的 Redshift 体积形状,渲染,Redshift,,0,110,v5-correction
+Redshift Wire Frame,Redshift 线框,材质,Redshift,,0,88,v5-plugin
+Reduce,减面,建模,Maya,,0,90,v5-curated
+reference,引用,Maya 核心,Maya,,0,60,v4.1-pro
+refl aniso,反射各向异性,材质,Maya,,0,40,v3.1-base
+refl aniso rotation,反射各向异性旋转,材质,Maya,,0,40,v3.1-base
+refl brdf,反射 BRDF,材质,Maya,,0,40,v3.1-base
+refl color,反射颜色,材质,Maya,,0,40,v3.1-base
+refl cutoff,反射截断,材质,Maya,,0,40,v3.1-base
+refl depth,反射深度,材质,Maya,,0,40,v3.1-base
+refl direct,反射直接光,材质,Maya,,0,40,v3.1-base
+refl edge tint,反射边缘色调,材质,Maya,,0,40,v3.1-base
+refl enablecutoff,反射启用截断,材质,Maya,,0,40,v3.1-base
+refl endmode,反射结束模式,材质,Maya,,0,40,v3.1-base
+refl fresnel mode,反射菲涅尔模式,材质,Maya,,0,40,v3.1-base
+refl indirect,反射间接光,材质,Maya,,0,40,v3.1-base
+refl ior,反射 IOR,材质,Maya,,0,40,v3.1-base
+refl is glossiness,反射使用光泽度,材质,Maya,,0,40,v3.1-base
+refl metalness,反射金属度,材质,Maya,,0,40,v3.1-base
+refl reflectivity,反射反射率,材质,Maya,,0,40,v3.1-base
+refl roughness,反射粗糙度,材质,Maya,,0,40,v3.1-base
+refl samples,反射采样数,灯光渲染,Maya,,0,40,v3.1-base
+refl weight,反射权重,材质,Maya,,0,40,v3.1-base
+Reflectivity,反射率,材质,Maya,,0,90,v5-curated
+refr abbe,折射阿贝数,材质,Maya,,0,40,v3.1-base
+refr absorption scale,折射吸收比例,材质,Maya,,0,40,v3.1-base
+refr color,折射颜色,材质,Maya,,0,40,v3.1-base
+refr cutoff,折射截断,材质,Maya,,0,40,v3.1-base
+refr depth,折射深度,材质,Maya,,0,40,v3.1-base
+refr enablecutoff,折射启用截断,材质,Maya,,0,40,v3.1-base
+refr ior,折射 IOR,材质,Maya,,0,40,v3.1-base
+refr is glossiness,折射使用光泽度,材质,Maya,,0,40,v3.1-base
+refr roughness,折射粗糙度,材质,Maya,,0,40,v3.1-base
+refr thin walled,折射薄壁,材质,Maya,,0,40,v3.1-base
+refr transmittance,折射透射率,材质,Maya,,0,40,v3.1-base
+refr use base ior,折射使用基础 IOR,材质,Maya,,0,40,v3.1-base
+refr weight,折射权重,材质,Maya,,0,40,v3.1-base
+refraction/transmission,折射/透射,材质,Maya,,0,40,v3.1-base
+Refresh,刷新,界面,通用,,0,90,v5-curated
+Relationship Editor,关系编辑器,界面,Maya,,0,90,v5-curated
+release notes,发行说明,通用界面,Maya,,0,40,v3.1-base
+Reload Shaders,重新加载着色器,流程,Flow,,0,88,v5-plugin
+remap,重映射,材质,Maya,,0,60,v4.1-pro
+Remesh,重新网格化,建模,Maya,,0,90,v5-curated
+Remove,移除,界面,通用,,0,90,v5-curated
+Remove V-Ray bake options from selection,从选定对象中移除 V-Ray 烘焙选项,渲染,V-Ray,,0,88,v5-plugin
+Remove V-Ray bake options from selection and sub-hierarchy,从选定对象及其子层级中移除 V-Ray 烘焙选项,渲染,V-Ray,,0,88,v5-plugin
+Remove VRayDisplacement from selection,从选定对象中移除 VRayDisplacement,渲染,V-Ray,,0,88,v5-plugin
+Remove VRayDisplacement from selection and sub-hierarchy,从选定对象及其子层级中移除 VRayDisplacement,渲染,V-Ray,,0,88,v5-plugin
+Remove VRayFur from selection,从选定对象中移除 VRayFur,毛发,V-Ray,,0,88,v5-plugin
+Remove VRayFur from selection and sub-hierarchy,从选定对象及其子层级中移除 VRayFur,毛发,V-Ray,,0,88,v5-plugin
+Remove VRayNURBSTessellation from selection,从选定对象中移除 VRayNURBSTessellation,渲染,V-Ray,,0,88,v5-plugin
+Remove VRayNURBSTessellation from selection and sub-hierarchy,从选定对象及其子层级中移除 VRayNURBSTessellation,渲染,V-Ray,,0,88,v5-plugin
+Remove VRayRenderableCurve from selection,从选定对象中移除 VRayRenderableCurve,渲染,V-Ray,,0,88,v5-plugin
+Remove VRayRenderableCurve from selection and sub-hierarchy,从选定对象及其子层级中移除 VRayRenderableCurve,渲染,V-Ray,,0,88,v5-plugin
+Rename,重命名,界面,通用,,0,90,v5-curated
+Render,渲染,渲染,Maya,,0,90,v5-curated
+Render Animation,渲染动画,渲染,Maya,,0,90,v5-curated
+Render Animation with Chaos Vantage,使用 Chaos Vantage 渲染动画,流程,Chaos,,0,88,v5-plugin
+Render Current Frame,渲染当前帧,渲染,Maya,,0,90,v5-curated
+render element,渲染元素,灯光渲染,Maya,,0,60,v4.1-pro
+Render Engine,渲染引擎,渲染,Maya,,0,90,v5-curated
+Render Layer,渲染层,渲染,Maya,,0,90,v5-curated
+Render Layers,渲染层,渲染,Maya,,0,90,v5-curated
+Render Pass,渲染通道,渲染,Maya,,0,90,v5-curated
+Render Passes,渲染通道,渲染,Maya,,0,90,v5-curated
+Render Region,渲染区域,渲染,通用,,0,88,v5-plugin
+render selection to texture,渲染选择到纹理,灯光渲染,Maya,,0,40,v3.1-base
+Render Sequence,渲染序列,渲染,Maya,,0,90,v5-curated
+Render Settings,渲染设置,渲染,Maya,,0,90,v5-curated
+Render Setup,渲染设置（Render Setup）,渲染,Maya,Maya 的 Render Setup 系统，保留英文以免与 Render Settings 混淆,0,90,v5-curated
+Render to AI Visualization,渲染到 AI 可视化视图,渲染,Arnold,,0,88,v5-plugin
+Render View,渲染视图,渲染,Maya,,0,90,v5-curated
+Render with the Arnold RenderView,使用 Arnold 渲染视图渲染,渲染,Arnold,,0,88,v5-plugin
+Renderable Camera,可渲染摄影机,相机,Maya,,0,90,v5-curated
+Renderer,渲染器,渲染,通用,,0,88,v5-plugin
+Rendering,渲染,渲染,Maya,,0,90,v5-curated
+Rendering Space,渲染色彩空间,渲染,Maya,,0,90,v5-curated
+replace,替换,Maya 核心,Maya,,0,60,v4.1-pro
+Reset,重置,界面,通用,,0,90,v5-curated
+reset redshift shelf,重置 Redshift 工具架,界面,Redshift,,0,110,v5-correction
+reset settings,重置设置,界面,Maya,,0,60,v4.1-pro
+Reset Transformations,重置变换,建模,Maya,,0,90,v5-curated
+Reset V-Ray VFB Position,重置 V-Ray VFB 位置,渲染,V-Ray,,0,88,v5-plugin
+Resolution Gate,分辨率门,相机,Maya,,0,90,v5-curated
+Rest Pose,静止姿势,绑定,Maya,,0,90,v5-curated
+restore defaults,恢复默认值,Maya 核心,Maya,,0,60,v4.1-pro
+Results,结果,界面,通用,,0,90,v5-curated
+retime,重定时,动画,Maya,,0,60,v4.1-pro
+Retopologize,重新拓扑,建模,Maya,,0,90,v5-curated
+Retopology,重新拓扑,建模,Maya,,0,90,v5-curated
+reverse,反转,Maya 核心,Maya,,0,60,v4.1-pro
+reverse node,反转节点,Maya 核心,Maya,,0,60,v4.1-pro
+Reverse Normals,反转法线,建模,Maya,,0,90,v5-curated
+Revolve,旋转成型,建模,Maya,,0,90,v5-curated
+RGB,RGB,通用,通用,色彩通道缩写,1,100,v5-protected
+RGBA,RGBA,通用,通用,色彩通道缩写,1,100,v5-protected
+Rig,绑定,绑定,Maya,名词可指角色绑定；动词 Rig 在绑定语境中常译作『绑定』,0,90,v5-curated
+Rigging,Rigging,绑定,Maya,菜单/模块名,1,100,v5-protected
+Rigging Manipulators,绑定操纵器,绑定,Maya,,0,88,v5-plugin
+Rigging Modules,绑定模块,绑定,Maya,,0,88,v5-plugin
+Rigid Bind,刚性绑定,绑定,Maya,,0,90,v5-curated
+ring,环形,通用界面,Maya,,0,40,v3.1-base
+ring equalizer,环形均衡器,通用界面,Maya,,0,40,v3.1-base
+Rotate UV,旋转 UV,UV,Maya,,0,90,v5-curated
+Rotation,旋转,通用,Maya,,0,90,v5-curated
+rotation interpolation,旋转插值,Maya 核心,Maya,,0,60,v4.1-pro
+Roughness,粗糙度,材质,Maya,,0,90,v5-curated
+Roughness Map,粗糙度贴图,材质,Maya,,0,90,v5-curated
+round,圆形,通用界面,Maya,,0,40,v3.1-base
+rs bumpmap shader,Redshift 凹凸贴图着色器,材质,Redshift,,0,40,v3.1-base
+rs displacement shader,Redshift 置换着色器,灯光渲染,Redshift,,0,40,v3.1-base
+rs environment shader,Redshift 环境着色器,材质,Redshift,,0,40,v3.1-base
+rs material id,Redshift 材质 ID,材质,Redshift,,0,40,v3.1-base
+rs photon shader,Redshift 光子着色器,材质,Redshift,,0,40,v3.1-base
+rs refraction samples,Redshift 折射采样数,灯光渲染,Redshift,,0,40,v3.1-base
+rs shadow shader,Redshift 阴影着色器,灯光渲染,Redshift,,0,40,v3.1-base
+rs surface shader,Redshift 曲面着色器,材质,Redshift,,0,40,v3.1-base
+rs volume shader,Redshift 体积着色器,材质,Redshift,,0,40,v3.1-base
+Samples,采样数,渲染,Maya,,0,90,v5-curated
+Sampling,采样,渲染,Maya,,0,90,v5-curated
+Saturation,饱和度,渲染,Maya,,0,90,v5-curated
+Save,保存,界面,通用,,0,90,v5-curated
+Save All,全部保存,界面,Maya,,0,90,v5-curated
+save as,另存为,界面,Maya,,0,60,v4.1-pro
+Save Preset,保存预设,界面,通用,,0,90,v5-curated
+Save Scene,保存场景,界面,Maya,,0,90,v5-curated
+Save Scene As,场景另存为,界面,Maya,,0,90,v5-curated
+scale,缩放,Maya 核心,Maya,,0,60,v4.1-pro
+Scale Constraint,缩放约束,绑定,Maya,,0,90,v5-curated
+scene export,场景导出,界面,Maya,,0,40,v3.1-base
+Script Editor,脚本编辑器,界面,Maya,,0,90,v5-curated
+scroll to bottom on message,消息滚动到底部,通用界面,Maya,,0,40,v3.1-base
+Sculpt Deformer,雕刻变形器,绑定,Maya,,0,90,v5-curated
+Sculpt Guides,雕刻引导线,毛发,XGen,,0,90,v5-curated
+Sculpting,Sculpting,建模,Maya,工具架名,1,100,v5-protected
+Search,搜索,界面,通用,,0,90,v5-curated
+Select,选择,界面,通用,,0,90,v5-curated
+select a grouping scheme,选择分组方案,界面,Maya,,0,40,v3.1-base
+Select All,全选,界面,Maya,,0,90,v5-curated
+Select Brush,选择笔刷,毛发,XGen,,0,90,v5-curated
+Select by Name,按名称选择,界面,Maya,,0,90,v5-curated
+Select Display Channels,选择显示通道,渲染,V-Ray,,0,88,v5-plugin
+Select File,选择文件,界面,通用,,0,90,v5-curated
+Select Folder,选择文件夹,界面,通用,,0,90,v5-curated
+Select Hierarchy,选择层级,界面,Maya,,0,90,v5-curated
+select islands assigned to the group,选择分配到该组的孤岛,界面,Maya,,0,40,v3.1-base
+select primitives,选择基本体,界面,Maya,,0,40,v3.1-base
+Select V-Ray Clipper Nodes,选择 V-Ray 剖切器节点,渲染,V-Ray,,0,88,v5-plugin
+Select V-Ray Sky Nodes,选择 V-Ray 天空节点,灯光,V-Ray,,0,88,v5-plugin
+Select V-Ray Sun Nodes,选择 V-Ray 太阳节点,灯光,V-Ray,,0,88,v5-plugin
+Select V-Ray Toon Nodes,选择 V-Ray 卡通节点,材质,V-Ray,,0,88,v5-plugin
+selected textures,选定纹理,材质,Maya,,0,40,v3.1-base
+Selection,选择,界面,Maya,,0,90,v5-curated
+Selection Lock,锁定选择,界面,Maya,,0,90,v5-curated
+Selection Rerouting Behaviour,选择重路由行为,流程,Flow,,0,88,v5-plugin
+Self Collision,自碰撞,动力学,Maya,,0,90,v5-curated
+Separate,分离对象,建模,Maya,,0,90,v5-curated
+Separate Meshes,分离网格,建模,Maya,,0,90,v5-curated
+Set Driven Key,设置驱动关键帧,动画,Maya,,0,90,v5-curated
+Set Key,设置关键帧,动画,Maya,,0,90,v5-curated
+Set Keyframe,设置关键帧,动画,Maya,,0,90,v5-curated
+Set Project,设置项目,界面,Maya,,0,90,v5-curated
+set range,设置范围,Maya 核心,Maya,,0,60,v4.1-pro
+Set Shading to Debug Mode,将着色设为调试模式,渲染,V-Ray,,0,88,v5-plugin
+settings,设置,界面,Maya,,0,60,v4.1-pro
+sew,缝合,Maya 核心,Maya,,0,60,v4.1-pro
+Sew UV Edges,缝合 UV 边,UV,Maya,,0,90,v5-curated
+Shaded,着色显示,界面,Maya,,0,90,v5-curated
+Shader,着色器,材质,Maya,,0,90,v5-curated
+ShaderFX,ShaderFX,材质,Maya,着色器系统名,1,100,v5-protected
+shaderfx game hair,ShaderFX 游戏毛发,材质,Maya,,0,40,v3.1-base
+shaderfx shader,ShaderFX 着色器,材质,Maya,,0,40,v3.1-base
+Shaders,着色器,材质,Maya,,0,90,v5-curated
+shading,着色,Maya 核心,Maya,,0,60,v4.1-pro
+shading group,着色组,Maya 核心,Maya,,0,60,v4.1-pro
+shadingengine,着色引擎,通用界面,Maya,,0,40,v3.1-base
+shadinggroup,着色组,通用界面,Maya,,0,40,v3.1-base
+Shadow Color,阴影颜色,灯光,Maya,,0,90,v5-curated
+Shadow Density,阴影密度,灯光,Maya,,0,90,v5-curated
+Shadow Linking,阴影链接,灯光,Maya,,0,90,v5-curated
+Shadow Matte,阴影遮罩,渲染,Maya,,0,90,v5-curated
+Shadow Opacity,阴影不透明度,灯光,Maya,,0,90,v5-curated
+Shadow Softness,阴影柔和度,灯光,Maya,,0,90,v5-curated
+sharp corner,锐角,通用界面,Maya,,0,40,v3.1-base
+sheen,光泽层,材质,Maya,,0,110,v5-correction
+Sheen Color,光泽层颜色,材质,Maya,,0,90,v5-curated
+sheen direct,光泽直接光,材质,Maya,,0,40,v3.1-base
+sheen indirect,光泽间接光,材质,Maya,,0,40,v3.1-base
+sheen is glossiness,光泽使用光泽度,材质,Maya,,0,40,v3.1-base
+Sheen Roughness,光泽层粗糙度,材质,Maya,,0,90,v5-curated
+sheen samples,光泽采样数,灯光渲染,Maya,,0,40,v3.1-base
+Sheen Weight,光泽层权重,材质,Maya,,0,90,v5-curated
+Shelf,工具架,界面,Maya,,0,90,v5-curated
+Shelf Editor,工具架编辑器,界面,Maya,,0,90,v5-curated
+shell border,壳边界,Maya 核心,Maya,,0,60,v4.1-pro
+show,显示,界面,Maya,,0,40,v3.1-base
+Show All,全部显示,界面,Maya,,0,90,v5-curated
+show attribute,显示属性,界面,Maya,,0,60,v4.1-pro
+Show Chaos Scatter Lister,显示 Chaos Scatter 列表,建模,Chaos,,0,88,v5-plugin
+Show Default V-Ray Bake Options,显示默认 V-Ray 烘焙选项,渲染,V-Ray,,0,88,v5-plugin
+Show Details,显示详细信息,界面,通用,,0,90,v5-curated
+show feedback display,显示反馈显示,界面,Maya,,0,40,v3.1-base
+show group assignment,显示分组分配,界面,Maya,,0,40,v3.1-base
+Show Selected,显示选定对象,界面,Maya,,0,90,v5-curated
+Show V-Ray Bake Options,显示 V-Ray 烘焙选项,渲染,V-Ray,,0,88,v5-plugin
+Show V-Ray VFB,显示 V-Ray VFB 帧缓存窗口,渲染,V-Ray,,0,88,v5-plugin
+Simulation,模拟,动力学,Maya,,0,90,v5-curated
+Sine,正弦,绑定,Maya,,0,90,v5-curated
+Skeleton,骨架,绑定,Maya,,0,90,v5-curated
+Skeleton Generator,骨架生成器,绑定,Maya,,0,90,v5-curated
+Skin Cluster,蒙皮簇,绑定,Maya,,0,90,v5-curated
+skip inside refl,跳过内部反射,材质,Maya,,0,40,v3.1-base
+Skydome Light,天空穹顶光,灯光,Maya,,0,90,v5-curated
+skydome lights,天空穹顶灯,灯光渲染,Maya,,0,40,v3.1-base
+slide,滑动,通用界面,Maya,,0,40,v3.1-base
+Slide Edge,滑动边,建模,Maya,,0,90,v5-curated
+Smooth,平滑,建模,Maya,,0,90,v5-curated
+Smooth Bind,平滑绑定,绑定,Maya,,0,90,v5-curated
+Smooth Brush,平滑笔刷,毛发,XGen,,0,90,v5-curated
+Smooth Mesh,平滑网格,建模,Maya,,0,90,v5-curated
+Smooth Preview,平滑预览,建模,Maya,,0,90,v5-curated
+Smooth Weights,平滑权重,绑定,Maya,,0,90,v5-curated
+snap to curve,吸附到曲线,建模,Maya,,0,60,v4.1-pro
+snap to grid,吸附到网格,Maya 核心,Maya,,0,60,v4.1-pro
+snap to points,吸附到点,Maya 核心,Maya,,0,60,v4.1-pro
+snap to project,投影吸附,Maya 核心,Maya,,0,60,v4.1-pro
+soft edge,软边,建模,Maya,,0,60,v4.1-pro
+Soft Modification,软修改,绑定,Maya,,0,90,v5-curated
+Soft Selection,软选择,建模,Maya,,0,90,v5-curated
+Soften Edge,软化边,建模,Maya,,0,90,v5-curated
+solo,独奏,动画,Maya,针对动画层/灯光独显；可结合上下文理解,0,110,v5-correction
+Solver,解算器,动力学,Maya,,0,90,v5-curated
+Sort,排序,界面,通用,,0,90,v5-curated
+specular,镜面反射,材质,Maya,Maya 渲染参数 Specular 的规范中文叫法,0,110,v5-correction
+specular color,镜面反射颜色,材质,Maya,,0,110,v5-correction
+Specular IOR,镜面反射折射率,材质,Maya,,0,90,v5-curated
+Specular Map,镜面反射贴图,材质,Maya,,0,90,v5-curated
+Specular Roughness,镜面反射粗糙度,材质,Maya,,0,90,v5-curated
+specular samples,镜面反射采样,材质,Maya,,0,110,v5-correction
+specular weight,镜面反射权重,材质,Maya,,0,110,v5-correction
+Spherical Mapping,球形映射,UV,Maya,,0,90,v5-curated
+Spin Edge,旋转边,建模,Maya,,0,90,v5-curated
+Spline Tangent,样条切线,动画,Maya,,0,90,v5-curated
+Spot Light,聚光灯,灯光,Maya,,0,90,v5-curated
+spread,扩散,材质,Maya,,0,110,v5-correction
+Squash,挤压,绑定,Maya,,0,90,v5-curated
+sRGB,sRGB,渲染,通用,色彩空间名,1,100,v5-protected
+ss amount,次表面散射量,通用界面,Maya,,0,40,v3.1-base
+ss extinction coeff,次表面消光系数,通用界面,Maya,,0,40,v3.1-base
+ss extinction scale,次表面消光比例,通用界面,Maya,,0,40,v3.1-base
+ss phase,次表面相位,通用界面,Maya,,0,40,v3.1-base
+ss samples,次表面采样数,灯光渲染,Maya,,0,40,v3.1-base
+ss scatter coeff,次表面散射系数,通用界面,Maya,,0,40,v3.1-base
+ss units mode,次表面单位模式,通用界面,Maya,,0,40,v3.1-base
+SSS,SSS,材质,通用,次表面散射缩写,1,100,v5-protected
+Standard Surface,标准曲面材质,材质,Maya,,0,90,v5-curated
+standin,standin,通用界面,Maya,保留产品名/技术缩写,1,40,v3.1-base
+Start Frame,起始帧,动画,Maya,,0,90,v5-curated
+Start Time,开始时间,动画,Maya,,0,90,v5-curated
+Status,状态,界面,通用,,0,90,v5-curated
+Status Line,状态栏,界面,Maya,,0,90,v5-curated
+step tangent,阶跃切线,动画,Maya,,0,60,v4.1-pro
+Stepped Tangent,阶跃切线,动画,Maya,,0,90,v5-curated
+Stingray PBS,Stingray PBS,材质,Maya,着色器名,1,100,v5-protected
+stitch,拼接,Maya 核心,Maya,,0,60,v4.1-pro
+Stop the Live-Link to Chaos Vantage,停止到 Chaos Vantage 的实时链接,流程,Chaos,,0,88,v5-plugin
+straighten shell,拉直 UV 壳,Maya 核心,Maya,,0,60,v4.1-pro
+straighten uv,拉直 UV,UV,Maya,,0,60,v4.1-pro
+Straighten UV Shell,拉直 UV 壳,UV,Maya,,0,90,v5-curated
+sub-surface,次表面,建模,Maya,,0,40,v3.1-base
+sub-surface multiple scattering,次表面多次散射,建模,Maya,,0,40,v3.1-base
+Subdivide,细分,建模,Maya,,0,90,v5-curated
+Subdivision,细分,渲染,Maya,,0,90,v5-curated
+Subdivision Surface,细分曲面,建模,Maya,,0,90,v5-curated
+Submit a New Flow Render Job,提交新的 Flow 渲染作业,流程,Flow,,0,88,v5-plugin
+Submit a New Flow Render Texture Baking Job,提交新的 Flow 渲染纹理烘焙作业,流程,Flow,,0,88,v5-plugin
+Submit New Render Job ...,提交新渲染作业...,流程,Flow,,0,88,v5-plugin
+Submit New Texture Baking Job ...,提交新纹理烘焙作业...,流程,Flow,,0,88,v5-plugin
+Submit New Turntable Job ...,提交新转台作业...,流程,Flow,,0,88,v5-plugin
+Submit to Chaos Cloud,提交到 Chaos Cloud,流程,Chaos,,0,88,v5-plugin
+Substance 3D Painter,Substance 3D Painter,材质,Substance,产品名,1,100,v5-protected
+Substeps,子步数,动力学,Maya,,0,90,v5-curated
+Substeps Count,子步数,动力学,Maya,,0,90,v5-curated
+Subsurface,次表面散射,材质,Maya,,0,90,v5-curated
+Subsurface Anisotropy,次表面散射各向异性,材质,Maya,,0,90,v5-curated
+Subsurface Color,次表面散射颜色,材质,Maya,,0,90,v5-curated
+Subsurface Radius,次表面散射半径,材质,Maya,,0,90,v5-curated
+Subsurface Scale,次表面散射缩放,材质,Maya,,0,90,v5-curated
+Subsurface Scattering,次表面散射,材质,Maya,,0,90,v5-curated
+Success,成功,界面,通用,,0,90,v5-curated
+support blog,支持博客,通用界面,Maya,,0,40,v3.1-base
+SVG,SVG,通用,通用,矢量图形格式缩写,1,100,v5-protected
+Sweep Mesh,扫掠网格,建模,Maya,,0,90,v5-curated
+Symmetry,对称,建模,Maya,,0,90,v5-curated
+sync patch visibility,同步面片可见性,通用界面,Maya,,0,40,v3.1-base
+tabs,选项卡,通用界面,Maya,,0,40,v3.1-base
+Tangent,切线,动画,Maya,,0,90,v5-curated
+Tangents,切线,动画,Maya,,0,90,v5-curated
+Target Weld,目标焊接,建模,Maya,,0,90,v5-curated
+tear off,分离为独立窗口,Maya 核心,Maya,,0,60,v4.1-pro
+tear-off,分离式窗口,Maya 核心,Maya,,0,60,v4.1-pro
+Tension,张力,绑定,Maya,,0,90,v5-curated
+Texel Density,纹素密度,UV,Maya,,0,90,v5-curated
+Texture,纹理,材质,Maya,,0,90,v5-curated
+texture coordinate,纹理坐标,材质,Maya,,0,60,v4.1-pro
+texture coordinates,纹理坐标,材质,Maya,,0,60,v4.1-pro
+Textured,纹理显示,界面,Maya,,0,90,v5-curated
+Textures,纹理,材质,Maya,,0,90,v5-curated
+TGA,TGA,流程,通用,图像格式名,1,100,v5-protected
+Thin Film,薄膜,材质,Maya,,0,90,v5-curated
+Thin Film IOR,薄膜折射率,材质,Maya,,0,90,v5-curated
+Thin Film Thickness,薄膜厚度,材质,Maya,,0,90,v5-curated
+TIFF,TIFF,流程,通用,图像格式名,1,100,v5-protected
+Time Editor,时间编辑器,动画,Maya,,0,90,v5-curated
+Time Slider,时间滑块,动画,Maya,,0,90,v5-curated
+Toggle Guides Selectability,切换引导线可选择性,毛发,XGen,,0,90,v5-curated
+Toggle Guides Visibility,切换引导线可见性,毛发,XGen,,0,90,v5-curated
+Toggle Use V-Ray VFB,切换使用 V-Ray VFB,渲染,V-Ray,,0,88,v5-plugin
+Tone Mapping,色调映射,渲染,Maya,,0,90,v5-curated
+Tool Box,工具箱,界面,Maya,,0,90,v5-curated
+tool cursor,工具光标,界面,Maya,,0,60,v4.1-pro
+Tool Settings,工具设置,界面,Maya,,0,90,v5-curated
+Toolbar,工具栏,界面,Maya,,0,90,v5-curated
+toolbox,工具箱,界面,Maya,,0,60,v4.1-pro
+Tools,工具,界面,通用,,0,90,v5-curated
+trace set,追踪集,渲染,Maya,,0,110,v5-correction
+trace sets,追踪集,渲染,Maya,,0,110,v5-correction
+Transform,变换,通用,Maya,,0,90,v5-curated
+transl color,透射颜色,通用界面,Maya,,0,40,v3.1-base
+transl weight,透射权重,通用界面,Maya,,0,40,v3.1-base
+translation,平移,Maya 核心,Maya,,0,60,v4.1-pro
+Transmission,透射,材质,Maya,,0,90,v5-curated
+Transmission Color,透射颜色,材质,Maya,,0,90,v5-curated
+Transmission Depth,透射深度,材质,Maya,,0,90,v5-curated
+Transmission Roughness,透射粗糙度,材质,Maya,,0,90,v5-curated
+Transmission Samples,透射采样,材质,Maya,,0,90,v5-curated
+Transmission Weight,透射权重,材质,Maya,,0,90,v5-curated
+transmittance,透射率,材质,Maya,,0,40,v3.1-base
+Triangulate,三角化,建模,Maya,,0,90,v5-curated
+Turbulence,湍流,动力学,Maya,,0,90,v5-curated
+Turn Selection into Lights (Apply Single VRayLightMesh),将选定对象转为灯光（应用单个 VRayLightMesh）,灯光,V-Ray,,0,88,v5-plugin
+Turn Selection into Lights (Works for Meshes Only),将选定对象转为灯光（仅适用于网格）,灯光,V-Ray,,0,88,v5-plugin
+Turtle,Turtle,渲染,Maya,渲染器名,1,100,v5-protected
+tutorials,教程,通用界面,Maya,,0,40,v3.1-base
+Twist,扭曲,绑定,Maya,,0,90,v5-curated
+Twist Brush,扭曲笔刷,毛发,XGen,,0,90,v5-curated
+TX,TX,流程,通用,Arnold 纹理缓存格式,1,100,v5-protected
+tx manager,TX 管理器,通用界面,Maya,,0,40,v3.1-base
+Type,类型,界面,通用,,0,90,v5-curated
+Un-tone-mapped (sRGB),Un-tone-mapped (sRGB),渲染,通用,OCIO 视图变换名,1,100,v5-protected
+Unbind Skin,解除蒙皮绑定,绑定,Maya,,0,90,v5-curated
+Undo,撤销,界面,Maya,,0,90,v5-curated
+undock,取消停靠,Maya 核心,Maya,,0,60,v4.1-pro
+Unfold,展开,UV,Maya,,0,90,v5-curated
+Union,并集,建模,Maya,,0,90,v5-curated
+Unity Neutral Tone-Map (sRGB),Unity Neutral Tone-Map (sRGB),渲染,通用,OCIO 视图变换名,1,100,v5-protected
+unlock attribute,解锁属性,Maya 核心,Maya,,0,60,v4.1-pro
+Unlock Attributes,解锁属性,界面,Maya,,0,90,v5-curated
+Unlock Normals,解锁法线,建模,Maya,,0,90,v5-curated
+unset groups,取消设置组,通用界面,Maya,,0,40,v3.1-base
+Update,更新,界面,通用,,0,90,v5-curated
+Update Full Scene,更新整个场景,流程,Chaos,,0,88,v5-plugin
+update preview,更新预览,界面,Maya,,0,40,v3.1-base
+update tx files,更新 TX 文件,界面,Maya,,0,40,v3.1-base
+Upload Image to Chaos Veras,上传图像到 Chaos Veras,流程,Chaos,,0,88,v5-plugin
+USD,USD,流程,通用,格式/标准名,1,100,v5-protected
+USD Preview Surface,USD Preview Surface,材质,USD,着色器标准名,1,100,v5-protected
+Use Default Material,使用默认材质,界面,Maya,,0,90,v5-curated
+use grouping scheme,使用分组方案,通用界面,Maya,,0,40,v3.1-base
+user guide,用户指南,动力学,Maya,,0,40,v3.1-base
+utilities,工具,通用界面,Maya,,0,40,v3.1-base
+UV,UV,UV,通用,纹理坐标,1,100,v5-protected
+UV Borders,UV 边界,UV,Maya,,0,90,v5-curated
+UV Distortion,UV 畸变,UV,Maya,,0,90,v5-curated
+UV Editor,UV 编辑器,UV,Maya,,0,90,v5-curated
+UV Layout,UV 布局,UV,Maya,,0,90,v5-curated
+UV Mapping,UV 映射,UV,Maya,,0,90,v5-curated
+UV Mode,UV 模式,UV,Maya,,0,90,v5-curated
+UV Overlap,UV 重叠,UV,Maya,,0,90,v5-curated
+UV Set,UV 集,UV,Maya,,0,90,v5-curated
+UV Sets,UV 集,UV,Maya,,0,90,v5-curated
+UV Shell,UV 壳,UV,Maya,,0,90,v5-curated
+UV Shells,UV 壳,UV,Maya,,0,90,v5-curated
+UV Snapshot,UV 快照,UV,Maya,,0,90,v5-curated
+UV Texture Editor,UV 纹理编辑器,UV,Maya,,0,90,v5-curated
+UV Toolkit,UV 工具包,UV,Maya,,0,90,v5-curated
+UVs,UVs,UV,通用,纹理坐标复数,1,100,v5-protected
+V-Ray,V-Ray,渲染,V-Ray,产品名,1,100,v5-protected
+V-Ray Bake,V-Ray 烘焙,渲染,V-Ray,,0,88,v5-plugin
+V-Ray Bake Options,V-Ray 烘焙选项,渲染,V-Ray,,0,88,v5-plugin
+V-Ray Clipper,V-Ray 剖切器,渲染,V-Ray,VRayClipper 裁切网格对象,0,88,v5-plugin
+V-Ray Decal,V-Ray 贴花,材质,V-Ray,,0,88,v5-plugin
+V-Ray Displacement,V-Ray 置换,渲染,V-Ray,,0,88,v5-plugin
+V-Ray Dome Light,V-Ray 穹顶灯光,灯光,V-Ray,,0,88,v5-plugin
+V-Ray Enmesh,V-Ray Enmesh 网格散布,建模,V-Ray,V-Ray Enmesh 专有功能，保留产品名,0,88,v5-plugin
+V-Ray Frame Buffer,V-Ray 帧缓存窗口（VFB）,渲染,V-Ray,,0,88,v5-plugin
+V-Ray Fur,V-Ray 毛发,毛发,V-Ray,,0,88,v5-plugin
+V-Ray Gaussian Splat,V-Ray 高斯泼溅,渲染,V-Ray,,0,88,v5-plugin
+V-Ray Help,V-Ray 帮助,界面,V-Ray,,0,88,v5-plugin
+V-Ray Ideas Portal,V-Ray 创意反馈平台,界面,V-Ray,,0,88,v5-plugin
+V-Ray IES Light,V-Ray IES 灯光,灯光,V-Ray,,0,88,v5-plugin
+V-Ray Light Lister,V-Ray 灯光列表,灯光,V-Ray,,0,88,v5-plugin
+V-Ray Light Meter,V-Ray 测光表,灯光,V-Ray,,0,88,v5-plugin
+V-Ray Material,V-Ray 材质,材质,V-Ray,,0,88,v5-plugin
+V-Ray Material Library Browser,V-Ray 材质库浏览器,材质,V-Ray,,0,88,v5-plugin
+V-Ray Mesh Light,V-Ray 网格灯光,灯光,V-Ray,,0,88,v5-plugin
+V-Ray Metaball,V-Ray 融球,建模,V-Ray,,0,88,v5-plugin
+V-Ray NURBS Tessellation,V-Ray NURBS 镶嵌细分,渲染,V-Ray,,0,88,v5-plugin
+V-Ray Object Properties,V-Ray 对象属性,渲染,V-Ray,,0,88,v5-plugin
+V-Ray Perfect Sphere,V-Ray 完美球体,建模,V-Ray,,0,88,v5-plugin
+V-Ray Plane,V-Ray 平面,建模,V-Ray,,0,88,v5-plugin
+V-Ray PluginNode,V-Ray 插件节点,材质,V-Ray,VRayPluginNode,0,88,v5-plugin
+V-Ray Proxy,V-Ray 代理,流程,V-Ray,,0,88,v5-plugin
+V-Ray Rect Light,V-Ray 矩形灯光,灯光,V-Ray,,0,88,v5-plugin
+V-Ray Renderable Curve,V-Ray 可渲染曲线,渲染,V-Ray,,0,88,v5-plugin
+V-Ray Renderable Curves,V-Ray 可渲染曲线,渲染,V-Ray,,0,88,v5-plugin
+V-Ray Scene,V-Ray 场景,流程,V-Ray,,0,88,v5-plugin
+V-Ray Scene Manager,V-Ray 场景管理器,流程,V-Ray,,0,88,v5-plugin
+V-Ray Sky,V-Ray 天空,灯光,V-Ray,,0,88,v5-plugin
+V-Ray Sphere Fade,V-Ray 球体渐隐,渲染,V-Ray,,0,88,v5-plugin
+V-Ray Sphere Light,V-Ray 球形灯光,灯光,V-Ray,,0,88,v5-plugin
+V-Ray Stereo Rig,V-Ray 立体摄影机绑定,相机,V-Ray,,0,88,v5-plugin
+V-Ray Sun,V-Ray 太阳,灯光,V-Ray,,0,88,v5-plugin
+V-Ray Toon,V-Ray 卡通,材质,V-Ray,,0,88,v5-plugin
+V-Ray VFB,V-Ray VFB 帧缓存窗口,渲染,V-Ray,,0,88,v5-plugin
+V-Ray Volume Grid,V-Ray 体积网格,渲染,V-Ray,,0,88,v5-plugin
+Value,值,通用,Maya,,0,90,v5-curated
+VDB,VDB,渲染,通用,体积格式缩写,1,100,v5-protected
+vector,向量,Maya 核心,Maya,,0,60,v4.1-pro
+Version,版本,界面,通用,,0,90,v5-curated
+vertex,顶点,材质,Maya,,0,60,v4.1-pro
+Vertex Mode,顶点模式,建模,Maya,,0,90,v5-curated
+Vertex Normal,顶点法线,建模,Maya,,0,90,v5-curated
+Vertex Normals,顶点法线,建模,Maya,,0,90,v5-curated
+vertices,顶点,Maya 核心,Maya,,0,60,v4.1-pro
+VFB,VFB,渲染,通用,Virtual Frame Buffer 帧缓存窗口,1,100,v5-protected
+view,视图,界面,Maya,,0,40,v3.1-base
+View Transform,视图变换,渲染,Maya,,0,90,v5-curated
+viewcube,viewcube,界面,Maya,保留产品名/技术缩写,1,40,v3.1-base
+Viewport,视口,界面,Maya,,0,90,v5-curated
+Viewport 2.0,Viewport 2.0,界面,Maya,,1,90,v5-curated
+Viewport 2.0 Settings,Viewport 2.0 设置,渲染,Maya,,0,90,v5-curated
+Viewport to AI Visualization,视口到 AI 可视化,渲染,Arnold,,0,88,v5-plugin
+visibility,可见性,Maya 核心,Maya,,0,60,v4.1-pro
+volume,体积,通用界面,Maya,,0,40,v3.1-base
+Volume Light,体积光,灯光,Maya,,0,90,v5-curated
+volume shader,体积着色器,材质,Maya,,0,60,v4.1-pro
+volume shape,体积形状,Maya 核心,Maya,,0,60,v4.1-pro
+VRay,VRay,渲染,V-Ray,产品名前缀,1,100,v5-protected
+VRay AL Surface,VRayAlSurface 材质,材质,V-Ray,,0,88,v5-plugin
+VRay Blend Mtl,VRayBlendMtl 混合材质,材质,V-Ray,,0,88,v5-plugin
+VRay Bump Mtl,VRayBumpMtl 凹凸材质,材质,V-Ray,,0,88,v5-plugin
+VRay Car Paint 2 Mtl,VRayCarPaint2Mtl 车漆材质,材质,V-Ray,,0,88,v5-plugin
+VRay Car Paint Mtl,VRayCarPaintMtl 车漆材质,材质,V-Ray,,0,88,v5-plugin
+VRay Displacement Mtl,VRayDisplacementMtl 置换材质,材质,V-Ray,,0,88,v5-plugin
+VRay Fast SSS2,VRayFastSSS2 快速次表面散射材质,材质,V-Ray,,0,88,v5-plugin
+VRay Flakes 2 Mtl,VRayFlakes2Mtl 金属片材质,材质,V-Ray,,0,88,v5-plugin
+VRay Flakes Mtl,VRayFlakesMtl 金属片材质,材质,V-Ray,,0,88,v5-plugin
+VRay Hair Next Mtl,VRayHairNextMtl 毛发材质,材质,V-Ray,,0,88,v5-plugin
+VRay Light Mtl,VRayLightMtl 灯光材质,材质,V-Ray,,0,88,v5-plugin
+VRay Material X,VRayMaterialX 材质,材质,V-Ray,,0,88,v5-plugin
+VRay Mesh Mtl,VRayMeshMtl 网格材质,材质,V-Ray,,0,88,v5-plugin
+VRay Mtl,VRayMtl 标准材质,材质,V-Ray,,0,88,v5-plugin
+VRay Mtl 2Sided,VRayMtl2Sided 双面材质,材质,V-Ray,,0,88,v5-plugin
+VRay Mtl GLSL,VRayMtlGLSL 材质,材质,V-Ray,,0,88,v5-plugin
+VRay Mtl MDL,VRayMtlMDL 材质,材质,V-Ray,,0,88,v5-plugin
+VRay Mtl OSL,VRayMtlOSL 材质,材质,V-Ray,,0,88,v5-plugin
+VRay Mtl Render Stats,VRayMtlRenderStats 渲染统计,材质,V-Ray,,0,88,v5-plugin
+VRay Mtl Wrapper,VRayMtlWrapper 材质包裹器,材质,V-Ray,,0,88,v5-plugin
+VRay Point Particle Mtl,VRayPointParticleMtl 粒子点材质,材质,V-Ray,,0,88,v5-plugin
+VRay Scanned,VRayScannedMtl 扫描材质,材质,V-Ray,,0,88,v5-plugin
+VRay Stochastic Flakes Mtl,VRayStochasticFlakesMtl 随机金属片材质,材质,V-Ray,,0,88,v5-plugin
+VRay Switch Mtl,VRaySwitchMtl 材质切换器,材质,V-Ray,,0,88,v5-plugin
+VRay Toon Mtl,VRayToonMtl 卡通材质,材质,V-Ray,,0,88,v5-plugin
+VRay VRmat Mtl,VRayVRmatMtl 材质,材质,V-Ray,,0,88,v5-plugin
+VRayAlSurface,VRayAlSurface 材质,材质,V-Ray,,0,88,v5-plugin
+VRayBlendMtl,VRayBlendMtl 混合材质,材质,V-Ray,,0,88,v5-plugin
+VRayBumpMtl,VRayBumpMtl 凹凸材质,材质,V-Ray,,0,88,v5-plugin
+VRayCarPaint2Mtl,VRayCarPaint2Mtl 车漆材质,材质,V-Ray,,0,88,v5-plugin
+VRayCarPaintMtl,VRayCarPaintMtl 车漆材质,材质,V-Ray,,0,88,v5-plugin
+VRayDisplacement: Right-click to assign V-Ray Displacement,VRayDisplacement：右键单击以指定 V-Ray 置换,渲染,V-Ray,,0,88,v5-plugin
+VRayDisplacementMtl,VRayDisplacementMtl 置换材质,材质,V-Ray,,0,88,v5-plugin
+VRayFastSSS2,VRayFastSSS2 快速次表面散射材质,材质,V-Ray,,0,88,v5-plugin
+VRayFlakes2Mtl,VRayFlakes2Mtl 金属片材质,材质,V-Ray,,0,88,v5-plugin
+VRayFlakesMtl,VRayFlakesMtl 金属片材质,材质,V-Ray,,0,88,v5-plugin
+VRayFur: Right-click to create V-Ray Fur,VRayFur：右键单击以创建 V-Ray 毛发,毛发,V-Ray,,0,88,v5-plugin
+VRayHairNextMtl,VRayHairNextMtl 毛发材质,材质,V-Ray,,0,88,v5-plugin
+VRayLightDome: Create a V-Ray Light Dome,VRayLightDome：创建 V-Ray 穹顶灯光,灯光,V-Ray,,0,88,v5-plugin
+VRayLightIES: Create a V-Ray IES Light,VRayLightIES：创建 V-Ray IES 灯光,灯光,V-Ray,,0,88,v5-plugin
+VRayLightMtl,VRayLightMtl 灯光材质,材质,V-Ray,,0,88,v5-plugin
+VRayLightRect: Create a V-Ray Light Rectangle,VRayLightRect：创建 V-Ray 矩形灯光,灯光,V-Ray,,0,88,v5-plugin
+VRayLightSphere: Create a V-Ray Light Sphere,VRayLightSphere：创建 V-Ray 球形灯光,灯光,V-Ray,,0,88,v5-plugin
+VRayMaterialX,VRayMaterialX 材质,材质,V-Ray,,0,88,v5-plugin
+VRayMeshMtl,VRayMeshMtl 网格材质,材质,V-Ray,,0,88,v5-plugin
+VRayMtl,VRayMtl 标准材质,材质,V-Ray,,0,88,v5-plugin
+VRayMtl2Sided,VRayMtl2Sided 双面材质,材质,V-Ray,,0,88,v5-plugin
+VRayMtlGLSL,VRayMtlGLSL 材质,材质,V-Ray,,0,88,v5-plugin
+VRayMtlMDL,VRayMtlMDL 材质,材质,V-Ray,,0,88,v5-plugin
+VRayMtlOSL,VRayMtlOSL 材质,材质,V-Ray,,0,88,v5-plugin
+VRayMtlRenderStats,VRayMtlRenderStats 渲染统计,材质,V-Ray,,0,88,v5-plugin
+VRayMtlWrapper,VRayMtlWrapper 材质包裹器,材质,V-Ray,,0,88,v5-plugin
+VRayPluginNode: Right-click to create V-Ray PluginNode,VRayPluginNode：右键单击以创建 V-Ray 插件节点,材质,V-Ray,,0,88,v5-plugin
+VRayPointParticleMtl,VRayPointParticleMtl 粒子点材质,材质,V-Ray,,0,88,v5-plugin
+VRayScannedMtl,VRayScannedMtl 扫描材质,材质,V-Ray,,0,88,v5-plugin
+VRayScene Manager,VRayScene 场景管理器,流程,V-Ray,,0,88,v5-plugin
+VRaySky: Create a V-Ray Sky Texture,VRaySky：创建 V-Ray 天空纹理,灯光,V-Ray,,0,88,v5-plugin
+VRayStochasticFlakesMtl,VRayStochasticFlakesMtl 随机金属片材质,材质,V-Ray,,0,88,v5-plugin
+VRaySun: Create a V-Ray Sun Light,VRaySun：创建 V-Ray 太阳灯光,灯光,V-Ray,,0,88,v5-plugin
+VRaySwitchMtl,VRaySwitchMtl 材质切换器,材质,V-Ray,,0,88,v5-plugin
+VRayToonMtl,VRayToonMtl 卡通材质,材质,V-Ray,,0,88,v5-plugin
+VRayVRmatMtl,VRayVRmatMtl 材质,材质,V-Ray,,0,88,v5-plugin
+Warning,警告,界面,通用,,0,90,v5-curated
+warnings,警告,通用界面,Maya,,0,40,v3.1-base
+Wedge Face,楔入面,建模,Maya,,0,90,v5-curated
+weight,权重,通用界面,Maya,,0,40,v3.1-base
+weight map,权重贴图,材质,Maya,,0,60,v4.1-pro
+weight paint,权重绘制,Maya 核心,Maya,,0,60,v4.1-pro
+Weighted Tangents,加权切线,动画,Maya,,0,90,v5-curated
+Weld Vertices,焊接顶点,建模,Maya,,0,90,v5-curated
+Width Brush,宽度笔刷,毛发,XGen,,0,90,v5-curated
+Wind,风,动力学,Maya,,0,90,v5-curated
+Wire Deformer,线变形器,绑定,Maya,,0,90,v5-curated
+Wireframe,线框,界面,Maya,,0,90,v5-curated
+Wireframe on Shaded,着色显示线框,界面,Maya,,0,90,v5-curated
+Working Space,工作色彩空间,渲染,Maya,,0,90,v5-curated
+Workspace,工作区,界面,Maya,,0,90,v5-curated
+Workspace Controls,工作区控件,界面,Maya,,0,90,v5-curated
+Workspaces,工作区,界面,Maya,,0,90,v5-curated
+world matrix,世界矩阵,Maya 核心,Maya,,0,60,v4.1-pro
+world space,世界空间,Maya 核心,Maya,,0,60,v4.1-pro
+Wrap Deformer,包裹变形器,绑定,Maya,,0,90,v5-curated
+X-Ray,X 射线显示,建模,Maya,,0,90,v5-curated
+X-Ray Joints,X 射线显示关节,绑定,Maya,,0,90,v5-curated
+XGen,XGen,毛发,XGen,产品名,1,100,v5-protected
+XGen Editor,XGen 编辑器,毛发,XGen,,0,90,v5-curated
+Zoo,Zoo,界面,Maya,工具集品牌名,1,100,v5-protected
+Zoo Renamer,Zoo Renamer,界面,Maya,工具集工具名,1,100,v5-protected
+Zoo Selection Sets,Zoo Selection Sets,界面,Maya,工具集工具名,1,100,v5-protected
