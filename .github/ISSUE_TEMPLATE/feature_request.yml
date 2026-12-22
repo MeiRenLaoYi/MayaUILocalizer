@@ -1,0 +1,32 @@
+name: ✨ 功能建议 / Feature Request
+description: 建议新的功能、插件适配或使用体验改进
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 想解决的问题
+      description: 这个功能能帮你完成什么？现在有什么不便？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的方案
+      placeholder: "例如：希望支持某个插件的菜单捕捉 / 希望离线表格支持某列 / 希望新增某个快捷操作"
+    validations:
+      required: false
+  - type: input
+    id: environment
+    attributes:
+      label: 相关环境
+      placeholder: "Maya 版本 / 插件名称与版本 / 操作系统"
+    validations:
+      required: false
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 补充说明或截图
+    validations:
+      required: false

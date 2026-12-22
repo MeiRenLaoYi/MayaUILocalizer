@@ -1,0 +1,44 @@
+name: 📖 术语纠错 / 术语建议
+description: 提交误译、漏译或希望补充的专业术语
+title: "[术语] "
+labels: ["term"]
+body:
+  - type: input
+    id: source
+    attributes:
+      label: 英文原文
+      placeholder: "例如：Photometric Light"
+    validations:
+      required: true
+  - type: input
+    id: suggestion
+    attributes:
+      label: 建议译法
+      placeholder: "例如：光度学灯光"
+    validations:
+      required: true
+  - type: input
+    id: context
+    attributes:
+      label: 出现位置 / 上下文
+      placeholder: "例如：V-Ray 灯光属性面板 / Arnold 菜单 / 某插件版本"
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: 参考依据或说明
+      description: 可附官方中文界面截图、文档链接或行业术语说明。
+    validations:
+      required: false
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 类型
+      options:
+        - 误译纠正
+        - 漏译补充
+        - 产品名 / 内部名应保护不译
+        - 新插件术语
+    validations:
+      required: true
