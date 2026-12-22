@@ -1,5 +1,17 @@
 # Maya UI 汉化中心 v5.0.0（MayaUILocalizer）
 
+[简体中文](README.md) | [English](README_EN.md)
+
+![Maya 2027.3+](https://img.shields.io/badge/Maya-2027.3%2B-37a779?style=flat-square)
+![Python 3.13](https://img.shields.io/badge/Python-3.13-3776AB?style=flat-square&logo=python&logoColor=white)
+![PySide6](https://img.shields.io/badge/PySide6-6.8-41CD52?style=flat-square&logo=qt&logoColor=white)
+![License MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)
+[![Release](https://img.shields.io/github/v/release/MeiRenLaoYi/MayaUILocalizer?style=flat-square&color=blue)](https://github.com/MeiRenLaoYi/MayaUILocalizer/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/MeiRenLaoYi/MayaUILocalizer/total?style=flat-square&color=brightgreen)](https://github.com/MeiRenLaoYi/MayaUILocalizer/releases)
+[![CI](https://github.com/MeiRenLaoYi/MayaUILocalizer/actions/workflows/ci.yml/badge.svg)](https://github.com/MeiRenLaoYi/MayaUILocalizer/actions/workflows/ci.yml)
+
+> [⬇ 下载 v5.0.0 发布包](https://github.com/MeiRenLaoYi/MayaUILocalizer/releases/latest) · 解压后把 `install_to_maya.py` 拖进 Maya 即可安装
+
 一款面向 **Maya 2027.3 及以上版本** 的持久化界面汉化工具：安装一次，之后每次启动 Maya 自动生效。自动捕捉新窗口与菜单、内置专业影视后期术语库、支持离线 CSV / Excel 翻译工作流与 OpenAI 兼容 API 辅助翻译。
 
 ![总览](docs/screenshots/01_总览_自启动生效.png)
@@ -176,7 +188,9 @@ exec(open(r"<仓库或解压目录>/uninstall_from_maya.py", encoding="utf-8").r
 ```text
 MayaUILocalizer/
 ├─ install_to_maya.py / uninstall_from_maya.py / launcher.py
-├─ README.md / 快速开始.txt
+├─ README.md / README_EN.md / LICENSE / 快速开始.txt
+├─ .github/  (ISSUE_TEMPLATE, pull_request_template.md, workflows/ci.yml)
+├─ tests/    (tests/test_core.py)
 ├─ docs/
 │  ├─ 术语库设计与质量评估报告.md
 │  ├─ 架构与持久化说明.md
@@ -203,3 +217,5 @@ MayaUILocalizer/
 ## 反馈与交流
 
 欢迎通过 GitHub Issues 提交使用问题、术语建议或插件适配需求。提交术语建议时请尽量附上：英文原文、出现位置（插件 / 窗口 / 控件）、建议译法与参考依据。
+
+如果这个项目对你有帮助，欢迎点一个 **⭐ Star**，或把它分享给同样使用 Maya / Arnold / V-Ray 的同事与朋友。你的 Star 和反馈会帮助项目持续更新。
